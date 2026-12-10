@@ -85,6 +85,8 @@ namespace PixelBeat.Gameplay
         public IReadOnlyList<ChartNote> Notes => notes;
         /// <summary>Zamana göre sıralı hayalet melodi notaları.</summary>
         public IReadOnlyList<ChartGhost> Ghosts => ghosts;
+        /// <summary>Haritada perdesi olan en az bir nota var (Piano Tiles tarzı çalma, GDD §7.4).</summary>
+        public bool HasPitch { get; private set; }
         public double LastBeat { get; private set; }
 
         /// <summary>Haritanın beat ↔ zaman dönüşümü (sabit ya da değişken tempo).</summary>
@@ -109,6 +111,7 @@ namespace PixelBeat.Gameplay
 
                 var note = new ChartNote(n.lane, n.beat, n.lengthBeats, tempo, n.pitch, n.velocity);
                 chart.notes.Add(note);
+                if (note.Pitch >= 0) chart.HasPitch = true;
                 chart.byLane[n.lane].Add(note);
                 if (n.beat + note.LengthBeats > chart.LastBeat) chart.LastBeat = n.beat + note.LengthBeats;
             }

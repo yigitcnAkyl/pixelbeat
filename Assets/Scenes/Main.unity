@@ -136,6 +136,7 @@ GameObject:
   - component: {fileID: 275090365}
   - component: {fileID: 275090372}
   - component: {fileID: 275090373}
+  - component: {fileID: 275090374}
   m_Layer: 0
   m_Name: Gameplay
   m_TagString: Untagged
@@ -404,6 +405,22 @@ MonoBehaviour:
   gravity: 520
   spawnSpreadPx: 24
   lifeSec: {x: 0.3, y: 0.55}
+--- !u!114 &275090374
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 275090364}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 07cd91b467e70aa4ca33d0fe9fc43025, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::PixelBeat.Gameplay.MelodyPlayback
+  conductor: {fileID: 364336860}
+  judgementSystem: {fileID: 275090369}
+  songLoader: {fileID: 275090365}
+  ghostGain: 0.7
 --- !u!1 &364336859
 GameObject:
   m_ObjectHideFlags: 0

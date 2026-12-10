@@ -63,6 +63,9 @@ namespace PixelBeat.Gameplay
         public bool AutoStartCustom => autoStartCustom && beatmapJson != null;
         public BeatClickTrack ClickTrack => clickTrack;
 
+        /// <summary>Yeni chart yüklendi, müzik/saat henüz başlamadı (ses hazırlığı için).</summary>
+        public event System.Action<NoteChart> ChartLoading;
+
         /// <summary>Şarkı (yeniden) başladı: yeni chart.</summary>
         public event System.Action<NoteChart> SongStarted;
 
@@ -168,13 +171,18 @@ namespace PixelBeat.Gameplay
             judgementSystem.Load(chart);
             noteSpawner.Load(chart);
 
-            conductor.Play(currentClip);
+            // Piano Tiles tarzı (GDD §7.4): perdeli haritada şarkı klibi çalmaz, melodiyi oyuncunun vuruşları çalar
+            // (MelodyPlayback). Ses hazırlığı saat başlamadan biter. Perdesiz harita eski davranışta kalır.
+            ChartLoading?.Invoke(chart);
+            var clip = chart.HasPitch ? null : currentClip;
+            conductor.Play(clip);
 
-            // Tık: şarkı yoksa metronom olarak, varsa istenirse kontrol için.
-            if (currentClip == null || addClickTrack)
+            // Tık: şarkı yokken metronom olarak (perdesiz harita), ya da istenirse beat takibini kontrol için.
+            bool metronome = !chart.HasPitch && clip == null;
+            if (metronome || addClickTrack)
             {
-                int last = currentClip != null
-                    ? Mathf.FloorToInt((float)tempo.TimeToBeat(currentClip.length))
+                int last = clip != null
+                    ? Mathf.FloorToInt((float)tempo.TimeToBeat(clip.length))
                     : Mathf.CeilToInt((float)chart.LastBeat) + tailBeats;
                 clickTrack.Begin(tempo, 0, last);
             }

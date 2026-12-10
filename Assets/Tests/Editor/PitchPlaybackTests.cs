@@ -144,5 +144,14 @@ namespace PixelBeat.Tests
             chart.Notes[0].State = NoteState.Holding;
             Assert.AreEqual(1, Tick(planner, 1.5).Count);
         }
+
+        [Test]
+        public void Chart_HasPitch_OnlyWhenSomeNoteHasPitch()
+        {
+            Assert.IsTrue(NoteChart.FromBeatmap(Map((1f, 60)), logWarnings: false).HasPitch);
+            var silent = new Beatmap { bpm = 120f };
+            silent.notes.Add(new BeatmapNote { lane = 0, beat = 1f });
+            Assert.IsFalse(NoteChart.FromBeatmap(silent, logWarnings: false).HasPitch);
+        }
     }
 }
