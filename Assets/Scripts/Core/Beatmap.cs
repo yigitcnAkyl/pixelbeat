@@ -24,6 +24,8 @@ namespace PixelBeat.Core
         [Tooltip("Değişken tempo: her tam beat'in ses dosyasındaki zamanı (sn), kesin artan. Boşsa bpm + offset.")]
         public List<double> beatTimes = new List<double>();
         public List<BeatmapNote> notes = new List<BeatmapNote>();
+        [Tooltip("Haritadan elenen melodi notaları (GDD §7.4): önceki nota doğru vurulduysa zamanında kendiliğinden çalar, puan vermez.")]
+        public List<GhostNote> ghosts = new List<GhostNote>();
 
         public bool HasBeatTimes => beatTimes != null && beatTimes.Count >= 2;
 
@@ -35,6 +37,7 @@ namespace PixelBeat.Core
             var map = JsonUtility.FromJson<Beatmap>(json);
             if (map.notes == null) map.notes = new List<BeatmapNote>();
             if (map.beatTimes == null) map.beatTimes = new List<double>();
+            if (map.ghosts == null) map.ghosts = new List<GhostNote>();
             return map;
         }
     }
@@ -48,5 +51,18 @@ namespace PixelBeat.Core
         public float beat;
         [Tooltip("0 = tap, > 0 = hold (beat)")]
         public float lengthBeats;
+        [Tooltip("Vurulunca çalan MIDI perdesi (0-127). -1 = perde yok (sessiz).")]
+        public int pitch = -1;
+        [Tooltip("MIDI velocity (1-127); 0 = varsayılan.")]
+        public int velocity;
+    }
+
+    /// <summary>Haritada nota olmayan ama melodide çalan nota (GDD §7.4).</summary>
+    [Serializable]
+    public class GhostNote
+    {
+        public float beat;
+        public int pitch = -1;
+        public int velocity;
     }
 }

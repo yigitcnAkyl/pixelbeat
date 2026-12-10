@@ -39,8 +39,15 @@ namespace PixelBeat.Gameplay
         /// </summary>
         public double HeldUntilSec { get; set; }
 
-        public ChartNote(int lane, double beat, double lengthBeats, TempoMap tempo)
+        /// <summary>Vurulunca çalan MIDI perdesi; -1 = sessiz.</summary>
+        public int Pitch { get; }
+        /// <summary>MIDI velocity (0 = varsayılan).</summary>
+        public int Velocity { get; }
+
+        public ChartNote(int lane, double beat, double lengthBeats, TempoMap tempo, int pitch = -1, int velocity = 0)
         {
+            Pitch = pitch;
+            Velocity = velocity;
             Lane = lane;
             Beat = beat;
             LengthBeats = lengthBeats > 0 ? lengthBeats : 0;
@@ -51,15 +58,33 @@ namespace PixelBeat.Gameplay
         }
     }
 
+    /// <summary>Haritada nota olmayan, oyuncunun akışı bozulmadıysa kendiliğinden çalan melodi notası (GDD §7.4).</summary>
+    public class ChartGhost
+    {
+        public double TimeSec { get; }
+        public int Pitch { get; }
+        public int Velocity { get; }
+
+        public ChartGhost(double timeSec, int pitch, int velocity)
+        {
+            TimeSec = timeSec;
+            Pitch = pitch;
+            Velocity = velocity;
+        }
+    }
+
     /// <summary>Beatmap'ten üretilen, zamana göre sıralı nota listesi.</summary>
     public class NoteChart
     {
         public const int LaneCount = 4;
 
         private readonly List<ChartNote> notes = new List<ChartNote>();
+        private readonly List<ChartGhost> ghosts = new List<ChartGhost>();
         private readonly List<ChartNote>[] byLane = new List<ChartNote>[LaneCount];
 
         public IReadOnlyList<ChartNote> Notes => notes;
+        /// <summary>Zamana göre sıralı hayalet melodi notaları.</summary>
+        public IReadOnlyList<ChartGhost> Ghosts => ghosts;
         public double LastBeat { get; private set; }
 
         /// <summary>Haritanın beat ↔ zaman dönüşümü (sabit ya da değişken tempo).</summary>
@@ -82,11 +107,16 @@ namespace PixelBeat.Gameplay
                     continue;
                 }
 
-                var note = new ChartNote(n.lane, n.beat, n.lengthBeats, tempo);
+                var note = new ChartNote(n.lane, n.beat, n.lengthBeats, tempo, n.pitch, n.velocity);
                 chart.notes.Add(note);
                 chart.byLane[n.lane].Add(note);
                 if (n.beat + note.LengthBeats > chart.LastBeat) chart.LastBeat = n.beat + note.LengthBeats;
             }
+
+            if (map.ghosts != null)
+                foreach (var g in map.ghosts)
+                    if (g.pitch >= 0) chart.ghosts.Add(new ChartGhost(tempo.BeatToTime(g.beat), g.pitch, g.velocity));
+            chart.ghosts.Sort((a, b) => a.TimeSec.CompareTo(b.TimeSec));
 
             chart.notes.Sort((a, b) => a.TimeSec.CompareTo(b.TimeSec));
             foreach (var list in chart.byLane) list.Sort((a, b) => a.TimeSec.CompareTo(b.TimeSec));
