@@ -37,8 +37,11 @@ namespace PixelBeat.Gameplay
         [SerializeField] private AudioClip clip;
         [SerializeField] private List<MapEntry> maps = new List<MapEntry>();
 
-        /// <summary>Harita türleri gösterim sırası (Vokal önce, GDD §7.2 vokalli şarkılarda tercih edilen).</summary>
-        public static readonly MapType[] TypeOrder = { MapType.Vocal, MapType.Melody };
+        /// <summary>
+        /// Arayüzde gösterilen harita türleri (GDD §7.4: Piano Tiles tarzında sadece Melodi). Vokal türü ve haritaları
+        /// katalogda/kodda durur; geri açmak için buraya <see cref="MapType.Vocal"/> eklemek yeter.
+        /// </summary>
+        public static readonly MapType[] TypeOrder = { MapType.Melody };
         public static readonly SongDifficulty[] Difficulties = { SongDifficulty.Easy, SongDifficulty.Normal, SongDifficulty.Hard };
 
         public SongEntry() { }

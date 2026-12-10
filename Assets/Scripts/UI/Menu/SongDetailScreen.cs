@@ -6,7 +6,7 @@ using UnityEngine;
 namespace PixelBeat.UI.Menu
 {
     /// <summary>
-    /// Şarkı detayı (GDD §11): ad, sanatçı, süre; harita türü sekmeleri (VOKAL / MELODI, sadece katalogda olanlar);
+    /// Şarkı detayı (GDD §11): ad, sanatçı, süre; harita türü sekmeleri (VOKAL / MELODI, sadece katalogda olanlar; vokal gizli);
     /// KOLAY / NORMAL / ZOR satırları (her birinde en yüksek skor + derece, harita yoksa YOK); BASLA.
     /// Son seçilen tür ve zorluk PlayerPrefs'te hatırlanır.
     /// </summary>
@@ -59,8 +59,8 @@ namespace PixelBeat.UI.Menu
             if (song != null)
             {
                 var types = song.AvailableTypes();
-                var lastType = (MapType)PlayerPrefs.GetInt(LastTypeKey, (int)MapType.Vocal);
-                type = types.Contains(lastType) ? lastType : types.Count > 0 ? types[0] : MapType.Vocal;
+                var lastType = (MapType)PlayerPrefs.GetInt(LastTypeKey, (int)MapType.Melody);
+                type = types.Contains(lastType) ? lastType : types.Count > 0 ? types[0] : MapType.Melody;
                 difficulty = (SongDifficulty)PlayerPrefs.GetInt(LastDifficultyKey, (int)SongDifficulty.Normal);
                 FixDifficulty();
             }

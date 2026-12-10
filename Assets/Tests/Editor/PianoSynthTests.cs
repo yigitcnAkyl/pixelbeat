@@ -82,5 +82,35 @@ namespace PixelBeat.Tests
             Assert.AreEqual(PianoSynth.MinPitch + 4, PianoSynth.FoldPitch(PianoSynth.MinPitch - 8));
             Assert.AreEqual(60, PianoSynth.FoldPitch(60));
         }
+
+        [Test]
+        public void PianoPlayer_PreparesClipsAndPlaysWithoutErrors_AndReportsLoadTime()
+        {
+            var go = new UnityEngine.GameObject("piano_test");
+            try
+            {
+                var piano = go.AddComponent<PianoPlayer>();
+                var pitches = new System.Collections.Generic.List<int>();
+                for (int p = 48; p <= 87; p++) pitches.Add(p); // ~40 perde (en kötü durum)
+                var sw = System.Diagnostics.Stopwatch.StartNew();
+                piano.Prepare(pitches);
+                sw.Stop();
+                UnityEngine.Debug.Log($"[PianoSynth] {pitches.Count} perde hazırlama süresi (PC, Editor): {sw.ElapsedMilliseconds} ms");
+                foreach (int p in pitches) Assert.IsTrue(piano.IsReady(p));
+                Assert.IsTrue(piano.IsReady(99), "aralık dışı perde (99 → 87) oktav katlanarak hazır");
+
+                int h = piano.Play(60, 100);
+                Assert.GreaterOrEqual(h, 0);
+                piano.Release(h);
+                piano.Release(h); // ikinci bırakış zararsız
+                Assert.AreEqual(-1, piano.Play(-1));
+                for (int i = 0; i < PianoPlayer.VoiceCount * 2; i++) piano.Play(60 + i % 10); // havuz taşması: en eski kesilir
+                piano.StopAll();
+            }
+            finally
+            {
+                UnityEngine.Object.DestroyImmediate(go);
+            }
+        }
     }
 }

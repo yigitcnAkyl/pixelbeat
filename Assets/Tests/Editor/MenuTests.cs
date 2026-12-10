@@ -225,7 +225,7 @@ namespace PixelBeat.Tests
             Assert.AreEqual(0, song.DurationSec);
 
             maps.Add(new MapEntry(MapType.Vocal, SongDifficulty.Easy, a));
-            CollectionAssert.AreEqual(new[] { MapType.Vocal, MapType.Melody }, song.AvailableTypes(), "Vokal önce");
+            CollectionAssert.AreEqual(new[] { MapType.Melody }, song.AvailableTypes(), "Vokal arayüzde gizli (GDD §7.4)");
 
             var catalog = ScriptableObject.CreateInstance<SongCatalog>();
             catalog.SetSongs(new List<SongEntry> { song });

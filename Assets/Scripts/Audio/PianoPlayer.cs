@@ -24,8 +24,11 @@ namespace PixelBeat.Audio
         /// <summary>Ana ses düzeyi 0–1 (oyunda müzik sesi ayarı).</summary>
         public float Volume { get; set; } = 1f;
 
-        private void Awake()
+        private void Awake() => EnsureVoices();
+
+        private void EnsureVoices()
         {
+            if (voices != null) return;
             voices = new AudioSource[VoiceCount];
             voiceGain = new float[VoiceCount];
             releaseLeft = new float[VoiceCount];
@@ -64,6 +67,7 @@ namespace PixelBeat.Audio
         public int Play(int pitch, int velocity = 0, float gain = 1f)
         {
             if (pitch < 0) return -1;
+            EnsureVoices();
             int v = PickVoice();
             if (velocity <= 0) velocity = DefaultVelocity;
             float vol = Mathf.Clamp01((0.3f + 0.7f * Mathf.Clamp01(velocity / 127f)) * gain * Volume);
@@ -82,7 +86,7 @@ namespace PixelBeat.Audio
         /// <summary>Tutamağın sesini kısa bir sönümle keser (hold bırakıldı / kırıldı). Eski tutamak yok sayılır.</summary>
         public void Release(int handle)
         {
-            if (handle < 0) return;
+            if (handle < 0 || voices == null) return;
             int v = handle % VoiceCount;
             if (generation[v] * VoiceCount + v != handle || !voices[v].isPlaying) return;
             releaseLeft[v] = ReleaseSec;
@@ -111,6 +115,7 @@ namespace PixelBeat.Audio
 
         private void Update()
         {
+            if (voices == null) return;
             for (int i = 0; i < VoiceCount; i++)
             {
                 if (releaseLeft[i] <= 0f) continue;
