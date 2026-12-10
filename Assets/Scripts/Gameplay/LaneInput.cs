@@ -77,7 +77,9 @@ namespace PixelBeat.Gameplay
 
             EnhancedTouchSupport.Enable();
 #if UNITY_EDITOR
-            if (simulateTouchWithMouseInEditor && !TouchSimulation.instance)
+            // Önceki Play oturumundan kalan örnek kapalı (enabled = false) olabilir: sadece "yok" değil "kapalı" da açılmalı,
+            // yoksa ikinci Play'de fare dokunuşa çevrilmez.
+            if (simulateTouchWithMouseInEditor && (!TouchSimulation.instance || !TouchSimulation.instance.enabled))
             {
                 TouchSimulation.Enable();
                 simulationEnabledByUs = true;
