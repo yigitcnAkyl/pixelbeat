@@ -133,6 +133,27 @@ Oyuncu ritmi çoğunlukla **sözlerden/şarkıcının sesinden** takip eder (kul
   - Akor (Zor): vokal bölgesinde **vurgulu hecenin kendisi** ikinci şeride (cümle başı ya da velocity %70'liğin üstü); enstrüman notası kullanılmaz. Dolguda §7.1 kuralı. Toplam pay %10.
   - Lumière: kapı 5.9–122.2 ve 147.3–196.5 sn (6.0 sn'de vokal stem'inde güçlü bir giriş hecesi var, ölçümdeki ~8 sn'den erken), kapı dışı 121 nota atıldı, 41 nota → 382 hece. Kolay 283 nota (vokal 223 / enstrüman 60), Normal 356 (281 / 75), Zor 474 (382 / 92, 43 akor). Geçişlerde komşu 4 sn yoğunluk farkı ≤ 0.7 nota/sn.
 
+### 7.3 Kayıt modu — haritayı kullanıcı çalarak yapar (ANA YÖNTEM)
+Otomatik üretimler (§7, §7.1, §7.2) oynandığında şarkıyla uyumsuz hissettirdi (uzatılan hecelerde hold yok, nakarat kötü). Sektörde de haritalar insanlar tarafından yapılır; otomatik yöntemler yardımcıdır. Bu yüzden **ana yöntem: kullanıcının şarkıyı dinleyerek çalması**. Otomatik modlar yerinde kalır (taslak/karşılaştırma için).
+- **Nerede:** Unity Editor'de (*PixelBeat > Kayıt Modu*), bilgisayarda klavyeyle (Unity Remote gecikmesi kaydı bozar). Katalogdan şarkı + harita adı seçilir.
+- **Giriş:** **S D K L = 4 şerit, şeridi kullanıcı seçer.** Kısa basış = tap; basılı tutma (≥ ~0.25 sn, ayarlanabilir) = hold, bırakılan an hold biter. ~40 ms içinde basılan iki tuş = akor.
+- **Zamanlama:** Klavye olaylarının kendi zaman damgası kullanılır (§6), kullanıcı offset'i (kalibrasyon) düşülür. Varsayılan olarak ızgaraya yapıştırma yok (insan hissi korunur); isteğe bağlı "hafif yapıştır" (beat alt bölümüne ±25 ms içindeyse).
+- **Hız:** Şarkı 0.5x / 0.75x / 1x çalınabilir; yavaş kayıtta zamanlar 1x'e çevrilir.
+- **Kayıt sırasında görsel:** Oyun alanı + yukarıdan "geçmiş" — basılan notalar vuruş çizgisinde belirip yukarı akar, böylece ne kaydedildiği görülür. Üstte şarkı süresi ve vokal/ses dalga formu.
+- **Çoklu deneme ve birleştirme (kullanıcı isteği: "tek seferde mükemmel yapamam"):** Kullanıcı aynı şarkıyı (ya da bölümü) **birkaç kez (ör. 3)** çalar; her deneme ayrı kaydedilir (`<şarkı>_take1.json`…). Sonra denemeler **otomatik birleştirilir**:
+  - Denemelerdeki notalar zamana göre eşleştirilir (aynı an ±~80 ms → aynı nota adayı).
+  - **Çoğunluk:** En az 2 denemede (3'te) bulunan notalar haritaya girer; sadece 1 denemede olanlar "belirsiz" işaretlenir ve varsayılan olarak girmez (düzenleyicide soluk gösterilir, tek tıkla eklenebilir).
+  - **Zaman:** Eşleşen notaların zamanlarının **medyanı**. Her denemenin sistematik erken/geç kayması (ortalama sapma) önce ölçülüp düzeltilir.
+  - **Şerit:** Çoğunluğun seçtiği şerit; hepsi farklıysa en tutarlı denemeninki.
+  - **Hold:** Çoğunluk basılı tuttuysa hold; uzunluk bitiş zamanlarının medyanı.
+  - **Akor:** Çoğunluk aynı anda iki şerit bastıysa akor.
+  - Birleştirme raporu: deneme başına not sayısı, eşleşme oranı, belirsiz not sayısı, her denemenin ortalama kayması.
+  - Yeni bir deneme eklenince birleştirme yeniden yapılır; denemeler silinmez.
+- **Bölüm kaydı (punch-in):** Zaman çizelgesinde bir aralık seçilir (ör. nakarat), o aralık döngüyle çalınır ve sadece oradaki notalar yeniden kaydedilir; dışı korunur. Başlamadan 2 sn önce çalmaya başlar (hazırlık).
+- **Düzenleyici:** Yatay zaman çizelgesi + dalga formu + 4 şerit. Notayı tıkla-sil, sürükle-taşı (zaman ve şerit), hold uzunluğunu kenarından çek, geri al/ileri al (Ctrl+Z/Y), seçili bölgeyi önizle. GDD §7 şerit kuralları **uyarı** olarak gösterilir (zorla düzeltilmez).
+- **Zorluklar:** Kullanıcı **Normal**'i kaydeder. **Kolay** = Normal'den türetilir (akorlar tek notaya iner, çok sık notalar seyreltilir, kısa hold'lar tap olur; cümle başları ve uzun hold'lar korunur). **Zor** = Normal + vurgulu yerlere akor (öneri olarak üretilir, kullanıcı düzenleyicide onaylar/değiştirir) ya da ayrıca kaydedilir.
+- **Kayıt:** Sonuç §7 JSON formatında `Assets/Data/Beatmaps/<şarkı>_rec_<zorluk>.json`; katalogda "KAYIT" harita türü (oyunda Vokal/Melodi'nin yanında, varsa varsayılan).
+
 ## 8. Görsel / Teknik
 - **Çözünürlük (dikey):** Genişlik **360 px sabit** (önceden 180; konsept görseldeki detay için 2 katına çıkarıldı), yükseklik telefonun en-boy oranına göre uzar (~640–800). Pixel Perfect Camera ile tam sayı büyütme (1080 px genişlikli telefonda 3x). Önemli öğeler (şeritler, vuruş çizgisi) güvenli alanda kalmalı; çentik/kamera deliği için Screen.safeArea dikkate alınır.
 - **Kare hızı:** Application.targetFrameRate = 60 (destekleyen telefonlarda 120 seçeneği sonra).
