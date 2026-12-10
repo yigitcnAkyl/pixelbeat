@@ -7,6 +7,7 @@
 - **Platform:** Android telefon, **dikey (portrait)**, dokunmatik. (PC sürümü yok; klavye sadece Unity Editor'de test için.)
 - **Görsel:** Retro arcade / neon pixel art. Koyu arka plan, parlak neon renkler, hafif CRT hissi.
 - **Çekirdek döngü:** Notalar yukarıdan aşağı akar → vuruş çizgisine geldiği anda doğru tuşa bas / basılı tut → değerlendirme + combo + skor.
+- **Piano Tiles hissi (§7.4):** Arka plan şarkısı yok; şarkının **melodisini oyuncu vuruşlarıyla çalar**. Doğru vuruş notanın perdesini piyano sesiyle çalar, kaçırılan nota sessiz kalır.
 
 ## 2. Kontroller
 - **Dokunmatik:** Ekranın alt kısmı 4 eşit dikey dokunma bölgesine ayrılır (her şerit = bir bölge).
@@ -63,7 +64,7 @@
 
 ## 6. Zamanlama (teknik — kritik)
 - Tüm oyun zamanı `AudioSettings.dspTime` ile ölçülür. `Time.time` kullanılmaz.
-- Müzik `AudioSource.PlayScheduled` ile, küçük bir gecikmeyle (ör. 1 sn) planlanarak başlatılır.
+- Müzik `AudioSource.PlayScheduled` ile, küçük bir gecikmeyle (ör. 1 sn) planlanarak başlatılır. **Perdeli haritalarda (§7.4) şarkı klibi çalınmaz:** Conductor klipsiz, sessiz bir saat olarak aynı dspTime mantığıyla çalışır (notalar ve değerlendirme aynı); melodiyi vuruşlar çalar. Perdesiz harita (eski/ritim) eski davranışta kalır: şarkı çalar, şarkı yoksa metronom.
 - **Conductor** sınıfı tek zaman kaynağıdır: BPM, şarkı offset'i, şarkı pozisyonu (sn ve beat), beat başına saniye.
 - Kullanıcı **ses offset'i** (ms) ayarı: ses/ekran/klavye gecikmesini telafi eder.
 - **Nota hızı** (scroll speed) ayarı: notaların ekranda kaç saniye önce görüneceği.
@@ -75,7 +76,8 @@
   - **Tempo:** isteğe bağlı `beatTimes` = her tam beat'in ses dosyasındaki zamanı (sn, kesin artan) → **değişken tempo**.
     Doluysa beat → zaman komşu iki beat arasında doğrusal hesaplanır (listenin önü/sonu ilk/son aralıkla devam eder); `bpm` ortalama tempodur (bilgi), `offset` kullanılmaz.
     Boşsa sabit tempo: zaman = `offset` + beat × 60/`bpm` (elle yazılan haritalar).
-  - Notalar: `lane` (0–3), `beat` (başlangıç, beat cinsinden, kesirli olabilir: 12.5 = 1/2, 12.25 = 1/4), `lengthBeats` (0 = tap, >0 = hold).
+  - Notalar: `lane` (0–3), `beat` (başlangıç, beat cinsinden, kesirli olabilir: 12.5 = 1/2, 12.25 = 1/4), `lengthBeats` (0 = tap, >0 = hold), `pitch` (vurulunca çalan MIDI perdesi, -1 = sessiz; varsayılan -1), `velocity` (1–127, 0 = varsayılan).
+  - `ghosts` (isteğe bağlı): haritada nota olmayan melodi notaları — `beat`, `pitch`, `velocity` (bkz. §7.4).
 - Beat cinsinden tutulur, böylece tempo ızgarasına oturur ve elle düzeltmek kolaydır.
 - Çalınacak beatmap ve şarkı (AudioClip) `SongLoader`'da Inspector'dan seçilir: **Zorluk** = Özel (tek beatmap: ritim modu / elle yazılmış) ya da Kolay / Normal / Zor; Kolay/Normal/Zor'da **Harita türü** = Melodi (§7.1) ya da Vokal (§7.2), her tür için üç ayrı alan. Şarkı yoksa beatmap'in beat'lerinde metronom tıkı çalar; "beat tıkı ekle" seçeneği şarkının üstüne tık ekler (beat takibini kulakla kontrol için).
 - **Otomatik üretici (Editor aracı, *PixelBeat > Beatmap Üretici*):** Ses dosyası + zorluk (1–10) + isteğe bağlı BPM ipucu →
@@ -111,7 +113,7 @@ Beat tabanlı üretim notaları ritme oturtur ama melodik şarkılarda "duyduğu
   - Lumiere (Basic Pitch, 2181 nota → melodi hattı 623): Kolay 323 nota (1.5/sn), Normal 458 (2.1/sn), Zor 594 (2.7/sn, 29 akor). Normal ilk notalar 0.95, 1.31, 2.42 sn.
 - **Sonraki iş — Kayıt modu:** Şarkı çalarken kullanıcı melodiye dokunur, dokunuşlar notaya dönüşür; otomatik haritadaki hatalar böyle düzeltilir.
 
-### 7.2 Vokal modu — sözlere göre nota (tercih edilen, vokalli şarkılarda)
+### 7.2 Vokal modu — sözlere göre nota (**arayüzde gizli**, §7.4: kod ve haritalar duruyor; geri açmak için `SongEntry.TypeOrder`'a `Vocal` eklenir)
 Oyuncu ritmi çoğunlukla **sözlerden/şarkıcının sesinden** takip eder (kullanıcı testi: masaya vururken vokali takip etti). Bu yüzden vokalli şarkılarda notalar **söylenen hecelere** konur.
 - **Girdiler:** Orijinal şarkı (oyunda çalan), **vokal stem'i** (Moises ile ayrıldı), vokal stem'inden Basic Pitch ile çıkarılmış **vokal MIDI**, isteğe bağlı **enstrüman stem'i** ("other") ve tam mix MIDI'si (§7.1).
   Lumière: `Assets/Audio/Stems/lumiere_vocals.mp3`, `Assets/Audio/Stems/lumiere_other.mp3`, `Assets/Audio/Midi/lumiere_vocals.mid` (532 nota), `Assets/Audio/Midi/lumiere_basicpitch.mid` (tam mix).
@@ -153,6 +155,22 @@ Otomatik üretimler (§7, §7.1, §7.2) oynandığında şarkıyla uyumsuz hisse
 - **Düzenleyici:** Yatay zaman çizelgesi + dalga formu + 4 şerit. Notayı tıkla-sil, sürükle-taşı (zaman ve şerit), hold uzunluğunu kenarından çek, geri al/ileri al (Ctrl+Z/Y), seçili bölgeyi önizle. GDD §7 şerit kuralları **uyarı** olarak gösterilir (zorla düzeltilmez).
 - **Zorluklar:** Kullanıcı **Normal**'i kaydeder. **Kolay** = Normal'den türetilir (akorlar tek notaya iner, çok sık notalar seyreltilir, kısa hold'lar tap olur; cümle başları ve uzun hold'lar korunur). **Zor** = Normal + vurgulu yerlere akor (öneri olarak üretilir, kullanıcı düzenleyicide onaylar/değiştirir) ya da ayrıca kaydedilir.
 - **Kayıt:** Sonuç §7 JSON formatında `Assets/Data/Beatmaps/<şarkı>_rec_<zorluk>.json`; katalogda "KAYIT" harita türü (oyunda Vokal/Melodi'nin yanında, varsa varsayılan).
+
+### 7.4 Piano Tiles tarzı çalma — melodiyi oyuncu çalar
+Karar: oyun şarkıyı kendi kendine çalmaz; **melodi oyuncunun vuruşlarıyla çalınır**. Vokal modu kullanılmaz, sadece melodi (§7.1).
+- **Vuruşta ses:** Perfect / Great / Good vuruşta notanın `pitch`'i piyano sesiyle çalar (velocity ses düzeyini belirler). Miss'te (basış kaçırıldı) ses yok.
+  Akorda iki perde birden çalar: **yüksek şerit yüksek perde** (üretici böyle yazar). Aralık dışı perdeler oktav katlanarak 36–96'ya alınır.
+- **Hold:** Tutuldukça ses sürer (piyanonun doğal sönümüyle); bırakınca ya da hold kırılınca 0.15 sn'de söner.
+- **Hayalet notalar (kullanıcı isteği: "eksik melodiyi çöz"):** Seyreltme ve şerit kısıtları melodinin bir kısmını haritadan eler (Lumière Kolay'da 623 melodi notasının 300'ü). Bu notalar `ghosts` listesine yazılır ve **kendiliğinden çalar**:
+  - Hayalet notadan hemen önceki nota(lar) (akorda ikisi de) **Hit ya da Holding** ise hayalet kendi zamanında çalar (ses düzeyi %70); **Missed** ise ya da öncesinde hiç nota yoksa **sessiz**.
+  - Önceki nota henüz değerlendirilmediyse (vuruş penceresi açık) bekler; en fazla 0.3 sn geç çalar, sonra atılır.
+  - Hayalet puan, combo ve can vermez, ekranda görünmez. Böylece bir nota kaçırılınca melodi de o noktadan sonra, yeni doğru vuruşa kadar susar (Piano Tiles'taki gibi).
+- **Ses:** Kodla sentezlenmiş piyano (`PianoSynth`): inharmonik harmonikler, üst harmoniklerin hızlı sönmesi, iki hafif akortsuz tel, kısa çekiç gürültüsü; bas daha uzun, tiz daha kısa (3.0 → 1.4 sn). Belirleyici (aynı perde → aynı örnekler), 22050 Hz mono.
+  Harita yüklenirken sadece haritadaki perdeler üretilir (40 perde ≈ 170 ms PC'de) ve önbelleğe alınır; ses saat başlamadan hazır. 16 sesli havuz, dolunca en eski ses kesilir.
+  İleride gerçek piyano sample'larıyla değiştirilebilir. Ses düzeyi **müzik sesi** ayarıdır (efekt sesi buton/kalibrasyon/beat tıkı için kalır).
+- **Üretim:** Melodi üretici (§7.1) her nota için `pitch`/`velocity` yazar, tam melodi hattından haritaya girmeyenleri `ghosts` yapar (aynı perde + aynı an eşleşmesi). `PixelBeat > Melodi Haritalarını Yenile (Lumière)` mevcut haritaları ses analizi yapmadan MIDI'den yeniden üretir.
+- **Kayıt modu / elle haritalar (§7.3):** `PixelBeat > Haritaya Perde Ata` (`PitchAttacher`): her nota zamanca en yakın melodi (MIDI) notasının perdesini alır. Eşleşme **bire bir** (en yakın çiftler önce, ±0.3 sn pencere); pencerede nota yoksa en yakın nota kullanılır ve raporda "uzak eşleşme" olarak sayılır. Akorda yüksek şerit yüksek perdeyi alır. Eşleşmeyen melodi notaları hayalet olur. Şerit, zaman ve uzunluk değişmez. Kayıt modu yazıldığında kayıttan sonra bu adım otomatik çalışmalı.
+- **Telefonda dikkat:** Vuruş sesi artık doğrudan oyuncunun dokunuşundan duyulduğu için Android ses gecikmesi daha hissedilir; ses offset kalibrasyonu ve DSP "Best latency" (§9) önemli. Telefonda henüz denenmedi.
 
 ## 8. Görsel / Teknik
 - **Çözünürlük (dikey):** Genişlik **360 px sabit** (önceden 180; konsept görseldeki detay için 2 katına çıkarıldı), yükseklik telefonun en-boy oranına göre uzar (~640–800). Pixel Perfect Camera ile tam sayı büyütme (1080 px genişlikli telefonda 3x). Önemli öğeler (şeritler, vuruş çizgisi) güvenli alanda kalmalı; çentik/kamera deliği için Screen.safeArea dikkate alınır.
@@ -204,7 +222,8 @@ Otomatik üretimler (§7, §7.1, §7.2) oynandığında şarkıyla uyumsuz hisse
 - Telifsiz müzik kullanılacak. BPM bilgisi şarkının kaynağından alınır.
 - Ses dosyaları: `Assets/Audio/Music/`. Müzik için Load Type = Decompress On Load veya Compressed In Memory (gecikme testine göre).
 - **Android ses gecikmesi** PC'den belirgin şekilde yüksek ve telefona göre değişir (onlarca–yüzlerce ms). Project Settings > Audio > DSP Buffer Size = Best latency. Bu yüzden **offset kalibrasyon ekranı prototipe dahil** (bkz. yol haritası). Bluetooth kulaklık gecikmeyi çok artırır; kalibrasyon bunu da telafi etmeli.
-- Vuruş sesi (hitsound) opsiyonel, ayarlardan kapatılabilir.
+- **Melodi sesi (§7.4):** Oyunda şarkı klibi çalmaz; ses, vuruşlarla çalınan sentez piyanodur. Klip yalnızca katalogda süre göstermek ve perdesiz (eski) haritalar için tutulur.
+- Ayrı bir vuruş sesi (hitsound) yok: melodi notasının kendisi geri bildirimdir.
 
 ## 10. Prototip kapsamı ve yol haritası
 Prototip: **1 şarkı, sadece oynanış.** Menü, şarkı seçimi, kayıt yok.
@@ -226,12 +245,14 @@ Prototip: **1 şarkı, sadece oynanış.** Menü, şarkı seçimi, kayıt yok.
    - Vokal modu (§7.2): + `lumiere_vocals.mp3` + `lumiere_vocals.mid` (yerel) → `lumiere_vocal_easy/normal/hard.json`; sahnede Vokal / Normal seçili. ✅
 7. **Neon görünüm:** Placeholder pixel art, efektler, geri bildirim. ✅ (telefonda build/FPS testi bekliyor (Unity Hub tamamen yeniden başlatılınca yapılacak))
 
+8. **Piano Tiles tarzı çalma (§7.4):** perdeli harita, sentez piyano, vuruşta melodi, hayalet notalar, perde atama aracı, vokal gizli. ✅ (telefonda denenmedi)
+
 Sonrası (prototip dışı): ana menü, şarkı seçimi, ayarlar ekranı, birden fazla zorluk, skor kaydı (§11, ✅ UI-2), Google Play yayını.
 
 ## 11. Arayüz (UI) — prototip sonrası ilk iş
 Ekranlar (hepsi dikey, 360 px genişlik, §8 sanat yönüne uygun, dokunmatik):
 - **Ana menü:** Üstte "PixelBeat" logosu, altında büyük **OYNA** ve **AYARLAR** butonları. Arka planda neon arka plan ve hafif animasyon.
-- **Şarkı listesi:** Dikey kaydırılabilir liste. Her satırda şarkı adı, sanatçı, süre ve o şarkıdaki **en iyi derece**. Şarkı seçilince: harita türü (**Vokal / Melodi**, sadece mevcut olanlar) ve zorluk (**Kolay / Normal / Zor**) seçimi, her zorluğun yanında en yüksek skor + derece. **BAŞLA** butonu. Şarkılar bir şarkı kataloğundan (ScriptableObject) gelir; yeni şarkı eklemek = kataloğa satır eklemek.
+- **Şarkı listesi:** Dikey kaydırılabilir liste. Her satırda şarkı adı, sanatçı, süre ve o şarkıdaki **en iyi derece**. Şarkı seçilince: harita türü (**Melodi**; Vokal §7.4 gereği gizli) ve zorluk (**Kolay / Normal / Zor**) seçimi, her zorluğun yanında en yüksek skor + derece. **BAŞLA** butonu. Şarkılar bir şarkı kataloğundan (ScriptableObject) gelir; yeni şarkı eklemek = kataloğa satır eklemek.
 - **Ayarlar:** Nota hızı (kaydırıcı, canlı önizleme), ses offset'i (ms, +/−) ve **KALİBRE ET** (mevcut kalibrasyon ekranı), müzik sesi, efekt sesi, CRT aç/kapa. PlayerPrefs'e kaydedilir.
 - **Oyun ekranı:** Mevcut HUD (skor, can, combo, streak) yeni stile uyarlanır. Duraklatma menüsü bu adımda yok; uygulama arka plana giderse şimdilik şarkı baştan başlar.
 - **Sonuç ekranı:** Yeni stilde büyük harf derecesi, skor, max combo, Perfect/Great/Good/Miss sayıları, FULL COMBO / ALL PERFECT rozeti, **YENİ REKOR** göstergesi; **TEKRAR** ve **MENÜ** butonları. FAILED ekranı da aynı butonlarla.
