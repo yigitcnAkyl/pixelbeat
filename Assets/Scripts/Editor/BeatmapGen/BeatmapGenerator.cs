@@ -16,6 +16,8 @@ namespace PixelBeat.EditorTools.BeatmapGen
     {
         public List<double> BeatTimes = new List<double>();
         public List<GeneratedNote> Notes = new List<GeneratedNote>();
+        /// <summary>Haritaya girmeyen ama melodide çalan notalar (GDD §7.4).</summary>
+        public List<GeneratedGhost> Ghosts = new List<GeneratedGhost>();
         public double DurationSec;
         public double MedianBpm, MinBpm, MaxBpm;
         public int OnsetCount;

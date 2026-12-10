@@ -12,6 +12,9 @@ namespace PixelBeat.EditorTools.BeatmapGen
         public double Time;
         /// <summary>Hold sonu; tap için Time.</summary>
         public double EndTime;
+        /// <summary>Vurulunca çalan MIDI perdesi (-1 = yok) ve velocity.</summary>
+        public int Pitch = -1;
+        public int Velocity;
         public bool IsHold => LengthBeats > 0;
     }
 
@@ -114,8 +117,9 @@ namespace PixelBeat.EditorTools.BeatmapGen
                     int right = BestLane(2, 3, LaneOk, cost);
                     if (left >= 0 && right >= 0)
                     {
-                        Add(result, note, left, 0, tempo);
-                        Add(result, note, right, 0, tempo);
+                        // Tiz perde sağ şeritte, alttaki akor notası sol şeritte.
+                        Add(result, note, left, 0, tempo, note.ChordPitch >= 0 ? note.ChordPitch : note.Pitch);
+                        Add(result, note, right, 0, tempo, note.Pitch);
                         handFreeAt[0] = handFreeAt[1] = t + MinHandGapSec;
                         lastLane = -1; run = 0; lastHand = -1; // akor tekli seriyi sıfırlar
                         contourLane = right;
@@ -138,7 +142,7 @@ namespace PixelBeat.EditorTools.BeatmapGen
                     stats.DemotedHolds++;
                 }
 
-                var g = Add(result, note, lane, length, tempo);
+                var g = Add(result, note, lane, length, tempo, note.Pitch);
                 int hand = HandOf(lane);
                 if (g.IsHold)
                 {
@@ -199,7 +203,7 @@ namespace PixelBeat.EditorTools.BeatmapGen
             return cost;
         }
 
-        private static GeneratedNote Add(List<GeneratedNote> list, PlannedNote n, int lane, double length, TempoMap tempo)
+        private static GeneratedNote Add(List<GeneratedNote> list, PlannedNote n, int lane, double length, TempoMap tempo, int pitch)
         {
             var g = new GeneratedNote
             {
@@ -208,6 +212,8 @@ namespace PixelBeat.EditorTools.BeatmapGen
                 LengthBeats = length,
                 Time = n.Time,
                 EndTime = length > 0 ? tempo.BeatToTime(n.Beat + length) : n.Time,
+                Pitch = pitch,
+                Velocity = n.Velocity,
             };
             list.Add(g);
             return g;

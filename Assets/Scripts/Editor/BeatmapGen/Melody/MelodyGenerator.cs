@@ -62,6 +62,7 @@ namespace PixelBeat.EditorTools.BeatmapGen.Melody
 
             var thinned = MelodyThinner.Thin(melody, preset.TargetNps, preset.MinGapSec);
             BuildFromLine(thinned, tempo, preset, offsetSec, result, AssignChords);
+            result.Ghosts = GhostBuilder.Build(melody, result.Notes, tempo, offsetSec);
             return result;
         }
 
@@ -94,7 +95,8 @@ namespace PixelBeat.EditorTools.BeatmapGen.Melody
             {
                 double t = m.Time + offsetSec;
                 if (t < 0) continue;
-                planned.Add(new PlannedNote { Time = t, Beat = tempo.TimeToBeat(t), Strength = m.Velocity / 127.0, Centroid = m.Pitch, Level = 0 });
+                planned.Add(new PlannedNote { Time = t, Beat = tempo.TimeToBeat(t), Strength = m.Velocity / 127.0, Centroid = m.Pitch, Level = 0,
+                    Pitch = m.Pitch, Velocity = m.Velocity, ChordPitch = m.ChordPitch });
                 source.Add(m);
             }
             result.OnsetCount = planned.Count;

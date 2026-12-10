@@ -361,8 +361,7 @@ namespace PixelBeat.EditorTools.BeatmapGen
                 notes = new List<BeatmapNote>(),
             };
             foreach (double t in r.BeatTimes) map.beatTimes.Add(System.Math.Round(t, 4));
-            foreach (var n in r.Notes)
-                map.notes.Add(new BeatmapNote { lane = n.Lane, beat = (float)n.Beat, lengthBeats = (float)n.LengthBeats });
+            BeatmapConvert.ApplyNotes(map, r);
             return map;
         }
 

@@ -613,2293 +613,4036 @@
     "notes": [
         {
             "lane": 1,
-            "beat": 1.8431761264801026,
-            "lengthBeats": 0.0
+            "beat": 1.8432334661483765,
+            "lengthBeats": 0.0,
+            "pitch": 62,
+            "velocity": 88
         },
         {
             "lane": 1,
-            "beat": 2.871901750564575,
-            "lengthBeats": 0.0
+            "beat": 2.8718302249908449,
+            "lengthBeats": 0.0,
+            "pitch": 62,
+            "velocity": 62
         },
         {
             "lane": 3,
-            "beat": 5.906864643096924,
-            "lengthBeats": 1.1525360345840455
+            "beat": 5.906899452209473,
+            "lengthBeats": 1.152470350265503,
+            "pitch": 67,
+            "velocity": 41
         },
         {
             "lane": 0,
-            "beat": 9.856612205505371,
-            "lengthBeats": 0.0
+            "beat": 9.856553077697754,
+            "lengthBeats": 0.0,
+            "pitch": 59,
+            "velocity": 78
         },
         {
             "lane": 3,
-            "beat": 10.460699081420899,
-            "lengthBeats": 0.0
+            "beat": 10.460670471191407,
+            "lengthBeats": 0.0,
+            "pitch": 64,
+            "velocity": 39
         },
         {
             "lane": 0,
-            "beat": 11.311262130737305,
-            "lengthBeats": 0.0
+            "beat": 11.311237335205079,
+            "lengthBeats": 0.0,
+            "pitch": 59,
+            "velocity": 77
         },
         {
             "lane": 1,
-            "beat": 13.846845626831055,
-            "lengthBeats": 0.0
+            "beat": 13.846842765808106,
+            "lengthBeats": 0.0,
+            "pitch": 61,
+            "velocity": 91
         },
         {
             "lane": 1,
-            "beat": 14.455105781555176,
-            "lengthBeats": 0.0
+            "beat": 14.455085754394532,
+            "lengthBeats": 0.0,
+            "pitch": 61,
+            "velocity": 78
         },
         {
             "lane": 2,
-            "beat": 15.848299980163575,
-            "lengthBeats": 1.4421840906143189
+            "beat": 15.848194122314454,
+            "lengthBeats": 1.4423255920410157,
+            "pitch": 62,
+            "velocity": 65
         },
         {
             "lane": 2,
-            "beat": 18.32046127319336,
-            "lengthBeats": 0.0
+            "beat": 18.320425033569337,
+            "lengthBeats": 0.0,
+            "pitch": 62,
+            "velocity": 78
         },
         {
             "lane": 1,
-            "beat": 19.008451461791993,
-            "lengthBeats": 0.0
+            "beat": 19.008337020874025,
+            "lengthBeats": 0.0,
+            "pitch": 62,
+            "velocity": 61
         },
         {
             "lane": 0,
-            "beat": 19.941486358642579,
-            "lengthBeats": 1.5900176763534547
+            "beat": 19.941591262817384,
+            "lengthBeats": 1.5898293256759644,
+            "pitch": 59,
+            "velocity": 97
         },
         {
             "lane": 0,
-            "beat": 21.976484298706056,
-            "lengthBeats": 0.0
+            "beat": 21.976390838623048,
+            "lengthBeats": 0.0,
+            "pitch": 59,
+            "velocity": 48
         },
         {
             "lane": 1,
-            "beat": 22.482446670532228,
-            "lengthBeats": 0.0
+            "beat": 22.48243522644043,
+            "lengthBeats": 0.0,
+            "pitch": 62,
+            "velocity": 99
         },
         {
             "lane": 1,
-            "beat": 23.31606101989746,
-            "lengthBeats": 0.0
+            "beat": 23.316070556640626,
+            "lengthBeats": 0.0,
+            "pitch": 61,
+            "velocity": 40
         },
         {
             "lane": 3,
-            "beat": 23.873064041137697,
-            "lengthBeats": 0.0
+            "beat": 23.87299156188965,
+            "lengthBeats": 0.0,
+            "pitch": 65,
+            "velocity": 64
         },
         {
             "lane": 0,
-            "beat": 25.948719024658204,
-            "lengthBeats": 0.0
+            "beat": 25.948694229125978,
+            "lengthBeats": 0.0,
+            "pitch": 59,
+            "velocity": 62
         },
         {
             "lane": 1,
-            "beat": 26.85503387451172,
-            "lengthBeats": 0.0
+            "beat": 26.85505485534668,
+            "lengthBeats": 0.0,
+            "pitch": 62,
+            "velocity": 51
         },
         {
             "lane": 2,
-            "beat": 28.22361946105957,
-            "lengthBeats": 0.0
+            "beat": 28.223573684692384,
+            "lengthBeats": 0.0,
+            "pitch": 66,
+            "velocity": 46
         },
         {
             "lane": 0,
-            "beat": 29.9539794921875,
-            "lengthBeats": 1.6279107332229615
+            "beat": 29.9541015625,
+            "lengthBeats": 1.6277046203613282,
+            "pitch": 61,
+            "velocity": 66
         },
         {
             "lane": 1,
-            "beat": 32.018924713134769,
-            "lengthBeats": 0.0
+            "beat": 32.01884841918945,
+            "lengthBeats": 0.0,
+            "pitch": 62,
+            "velocity": 96
         },
         {
             "lane": 3,
-            "beat": 32.71455383300781,
-            "lengthBeats": 0.0
+            "beat": 32.714561462402347,
+            "lengthBeats": 0.0,
+            "pitch": 71,
+            "velocity": 62
         },
         {
             "lane": 1,
-            "beat": 34.25421905517578,
-            "lengthBeats": 0.0
+            "beat": 34.25428771972656,
+            "lengthBeats": 0.0,
+            "pitch": 64,
+            "velocity": 84
         },
         {
             "lane": 0,
             "beat": 35.63423538208008,
-            "lengthBeats": 0.0
+            "lengthBeats": 0.0,
+            "pitch": 61,
+            "velocity": 77
         },
         {
             "lane": 3,
-            "beat": 36.98517990112305,
-            "lengthBeats": 0.0
+            "beat": 36.98513412475586,
+            "lengthBeats": 0.0,
+            "pitch": 74,
+            "velocity": 37
         },
         {
             "lane": 1,
-            "beat": 38.159828186035159,
-            "lengthBeats": 0.0
+            "beat": 38.15985870361328,
+            "lengthBeats": 0.0,
+            "pitch": 64,
+            "velocity": 65
         },
         {
             "lane": 1,
-            "beat": 39.289207458496097,
-            "lengthBeats": 0.0
+            "beat": 39.2891731262207,
+            "lengthBeats": 0.0,
+            "pitch": 64,
+            "velocity": 102
         },
         {
             "lane": 0,
-            "beat": 40.282840728759769,
-            "lengthBeats": 0.0
+            "beat": 40.282752990722659,
+            "lengthBeats": 0.0,
+            "pitch": 64,
+            "velocity": 62
         },
         {
             "lane": 0,
-            "beat": 41.39046096801758,
-            "lengthBeats": 0.0
+            "beat": 41.3904914855957,
+            "lengthBeats": 0.0,
+            "pitch": 61,
+            "velocity": 113
         },
         {
             "lane": 1,
-            "beat": 42.73569107055664,
-            "lengthBeats": 0.0
+            "beat": 42.73573684692383,
+            "lengthBeats": 0.0,
+            "pitch": 62,
+            "velocity": 66
         },
         {
             "lane": 1,
-            "beat": 43.935733795166019,
-            "lengthBeats": 0.0
+            "beat": 43.93573760986328,
+            "lengthBeats": 0.0,
+            "pitch": 64,
+            "velocity": 93
         },
         {
             "lane": 3,
-            "beat": 44.628543853759769,
-            "lengthBeats": 1.036466121673584
+            "beat": 44.62862014770508,
+            "lengthBeats": 1.0364453792572022,
+            "pitch": 70,
+            "velocity": 45
         },
         {
             "lane": 0,
-            "beat": 46.05509567260742,
-            "lengthBeats": 1.4003946781158448
+            "beat": 46.05512237548828,
+            "lengthBeats": 1.4003751277923585,
+            "pitch": 61,
+            "velocity": 78
         },
         {
             "lane": 2,
-            "beat": 47.823028564453128,
-            "lengthBeats": 1.9218220710754395
+            "beat": 47.82296371459961,
+            "lengthBeats": 1.9218765497207642,
+            "pitch": 71,
+            "velocity": 80
         },
         {
             "lane": 3,
-            "beat": 50.87417221069336,
-            "lengthBeats": 0.0
+            "beat": 50.87407302856445,
+            "lengthBeats": 0.0,
+            "pitch": 74,
+            "velocity": 61
         },
         {
             "lane": 3,
             "beat": 51.648555755615237,
-            "lengthBeats": 0.0
+            "lengthBeats": 0.0,
+            "pitch": 79,
+            "velocity": 40
         },
         {
             "lane": 1,
-            "beat": 53.421199798583987,
-            "lengthBeats": 0.0
+            "beat": 53.42116928100586,
+            "lengthBeats": 0.0,
+            "pitch": 67,
+            "velocity": 42
         },
         {
             "lane": 0,
-            "beat": 55.239078521728519,
-            "lengthBeats": 0.0
+            "beat": 55.23899459838867,
+            "lengthBeats": 0.0,
+            "pitch": 66,
+            "velocity": 91
         },
         {
             "lane": 2,
-            "beat": 59.03105926513672,
-            "lengthBeats": 0.0
+            "beat": 59.03107452392578,
+            "lengthBeats": 0.0,
+            "pitch": 73,
+            "velocity": 81
         },
         {
             "lane": 2,
-            "beat": 59.91793441772461,
-            "lengthBeats": 0.0
+            "beat": 59.91798782348633,
+            "lengthBeats": 0.0,
+            "pitch": 73,
+            "velocity": 78
         },
         {
             "lane": 3,
-            "beat": 61.033470153808597,
-            "lengthBeats": 0.0
+            "beat": 61.03355407714844,
+            "lengthBeats": 0.0,
+            "pitch": 76,
+            "velocity": 65
         },
         {
             "lane": 2,
-            "beat": 61.94410705566406,
-            "lengthBeats": 0.0
+            "beat": 61.94419860839844,
+            "lengthBeats": 0.0,
+            "pitch": 74,
+            "velocity": 46
         },
         {
             "lane": 1,
-            "beat": 63.871761322021487,
-            "lengthBeats": 0.0
+            "beat": 63.8717155456543,
+            "lengthBeats": 0.0,
+            "pitch": 71,
+            "velocity": 61
         },
         {
             "lane": 2,
-            "beat": 66.82968139648438,
-            "lengthBeats": 0.0
+            "beat": 66.8296890258789,
+            "lengthBeats": 0.0,
+            "pitch": 74,
+            "velocity": 85
         },
         {
             "lane": 2,
-            "beat": 67.80960083007813,
-            "lengthBeats": 0.0
+            "beat": 67.80949401855469,
+            "lengthBeats": 0.0,
+            "pitch": 74,
+            "velocity": 54
         },
         {
             "lane": 1,
-            "beat": 68.90575408935547,
-            "lengthBeats": 0.0
+            "beat": 68.90571594238281,
+            "lengthBeats": 0.0,
+            "pitch": 71,
+            "velocity": 46
         },
         {
             "lane": 0,
-            "beat": 70.1971664428711,
-            "lengthBeats": 1.319814920425415
+            "beat": 70.19712829589844,
+            "lengthBeats": 1.3198294639587403,
+            "pitch": 64,
+            "velocity": 70
         },
         {
             "lane": 2,
-            "beat": 71.91705322265625,
-            "lengthBeats": 0.0
+            "beat": 71.91706848144531,
+            "lengthBeats": 0.0,
+            "pitch": 76,
+            "velocity": 59
         },
         {
             "lane": 0,
-            "beat": 74.53128051757813,
-            "lengthBeats": 0.0
+            "beat": 74.53129577636719,
+            "lengthBeats": 0.0,
+            "pitch": 66,
+            "velocity": 84
         },
         {
             "lane": 3,
-            "beat": 75.47258758544922,
-            "lengthBeats": 0.0
+            "beat": 75.4726333618164,
+            "lengthBeats": 0.0,
+            "pitch": 98,
+            "velocity": 53
         },
         {
             "lane": 0,
-            "beat": 76.46977996826172,
-            "lengthBeats": 0.0
+            "beat": 76.46981811523438,
+            "lengthBeats": 0.0,
+            "pitch": 64,
+            "velocity": 87
         },
         {
             "lane": 1,
-            "beat": 77.4443130493164,
-            "lengthBeats": 0.0
+            "beat": 77.44425964355469,
+            "lengthBeats": 0.0,
+            "pitch": 71,
+            "velocity": 65
         },
         {
             "lane": 1,
-            "beat": 78.78136444091797,
-            "lengthBeats": 1.6277748346328736
+            "beat": 78.78125762939453,
+            "lengthBeats": 1.6278835535049439,
+            "pitch": 70,
+            "velocity": 51
         },
         {
             "lane": 0,
-            "beat": 81.95210266113281,
-            "lengthBeats": 0.0
+            "beat": 81.95207977294922,
+            "lengthBeats": 0.0,
+            "pitch": 62,
+            "velocity": 51
         },
         {
             "lane": 3,
-            "beat": 83.10847473144531,
-            "lengthBeats": 0.0
+            "beat": 83.10836791992188,
+            "lengthBeats": 0.0,
+            "pitch": 90,
+            "velocity": 47
         },
         {
             "lane": 0,
-            "beat": 84.80545043945313,
-            "lengthBeats": 1.0884233713150025
+            "beat": 84.80538177490235,
+            "lengthBeats": 1.088572382926941,
+            "pitch": 66,
+            "velocity": 52
         },
         {
             "lane": 0,
-            "beat": 86.32866668701172,
-            "lengthBeats": 0.0
+            "beat": 86.32874298095703,
+            "lengthBeats": 0.0,
+            "pitch": 66,
+            "velocity": 74
         },
         {
             "lane": 1,
-            "beat": 86.95223236083985,
-            "lengthBeats": 0.0
+            "beat": 86.95225524902344,
+            "lengthBeats": 0.0,
+            "pitch": 66,
+            "velocity": 83
         },
         {
             "lane": 0,
-            "beat": 88.29368591308594,
-            "lengthBeats": 0.0
+            "beat": 88.29363250732422,
+            "lengthBeats": 0.0,
+            "pitch": 62,
+            "velocity": 84
         },
         {
             "lane": 1,
-            "beat": 89.18855285644531,
-            "lengthBeats": 0.0
+            "beat": 89.18856811523438,
+            "lengthBeats": 0.0,
+            "pitch": 66,
+            "velocity": 59
         },
         {
             "lane": 1,
             "beat": 90.11531066894531,
-            "lengthBeats": 0.0
+            "lengthBeats": 0.0,
+            "pitch": 66,
+            "velocity": 55
         },
         {
             "lane": 3,
-            "beat": 90.96546936035156,
-            "lengthBeats": 0.0
+            "beat": 90.9654312133789,
+            "lengthBeats": 0.0,
+            "pitch": 83,
+            "velocity": 44
         },
         {
             "lane": 2,
-            "beat": 91.89778137207031,
-            "lengthBeats": 0.0
+            "beat": 91.8977279663086,
+            "lengthBeats": 0.0,
+            "pitch": 79,
+            "velocity": 58
         },
         {
             "lane": 0,
-            "beat": 93.18746948242188,
-            "lengthBeats": 0.0
+            "beat": 93.18753814697266,
+            "lengthBeats": 0.0,
+            "pitch": 64,
+            "velocity": 70
         },
         {
             "lane": 0,
-            "beat": 93.80330657958985,
-            "lengthBeats": 0.0
+            "beat": 93.80335235595703,
+            "lengthBeats": 0.0,
+            "pitch": 64,
+            "velocity": 62
         },
         {
             "lane": 1,
-            "beat": 94.8310546875,
-            "lengthBeats": 0.0
+            "beat": 94.83097839355469,
+            "lengthBeats": 0.0,
+            "pitch": 66,
+            "velocity": 45
         },
         {
             "lane": 0,
-            "beat": 95.86392211914063,
-            "lengthBeats": 0.0
+            "beat": 95.8637924194336,
+            "lengthBeats": 0.0,
+            "pitch": 64,
+            "velocity": 48
         },
         {
             "lane": 1,
-            "beat": 97.8608169555664,
-            "lengthBeats": 0.0
+            "beat": 97.86089324951172,
+            "lengthBeats": 0.0,
+            "pitch": 66,
+            "velocity": 65
         },
         {
             "lane": 1,
-            "beat": 98.84883117675781,
-            "lengthBeats": 0.0
+            "beat": 98.84892272949219,
+            "lengthBeats": 0.0,
+            "pitch": 66,
+            "velocity": 80
         },
         {
             "lane": 0,
-            "beat": 100.19868469238281,
-            "lengthBeats": 0.0
+            "beat": 100.19860076904297,
+            "lengthBeats": 0.0,
+            "pitch": 62,
+            "velocity": 81
         },
         {
             "lane": 1,
-            "beat": 101.07364654541016,
-            "lengthBeats": 0.0
+            "beat": 101.07355499267578,
+            "lengthBeats": 0.0,
+            "pitch": 66,
+            "velocity": 48
         },
         {
             "lane": 1,
-            "beat": 101.86595916748047,
-            "lengthBeats": 0.0
+            "beat": 101.8658447265625,
+            "lengthBeats": 0.0,
+            "pitch": 66,
+            "velocity": 82
         },
         {
             "lane": 3,
-            "beat": 102.93975830078125,
-            "lengthBeats": 0.0
+            "beat": 102.93962097167969,
+            "lengthBeats": 0.0,
+            "pitch": 78,
+            "velocity": 48
         },
         {
             "lane": 1,
-            "beat": 104.34676361083985,
-            "lengthBeats": 0.0
+            "beat": 104.34683990478516,
+            "lengthBeats": 0.0,
+            "pitch": 66,
+            "velocity": 81
         },
         {
             "lane": 0,
-            "beat": 105.84970092773438,
-            "lengthBeats": 0.0
+            "beat": 105.84960174560547,
+            "lengthBeats": 0.0,
+            "pitch": 64,
+            "velocity": 47
         },
         {
             "lane": 0,
-            "beat": 107.60441589355469,
-            "lengthBeats": 0.0
+            "beat": 107.60440826416016,
+            "lengthBeats": 0.0,
+            "pitch": 62,
+            "velocity": 107
         },
         {
             "lane": 1,
-            "beat": 108.89903259277344,
-            "lengthBeats": 0.0
+            "beat": 108.89911651611328,
+            "lengthBeats": 0.0,
+            "pitch": 61,
+            "velocity": 80
         },
         {
             "lane": 1,
-            "beat": 110.10357666015625,
-            "lengthBeats": 0.0
+            "beat": 110.10355377197266,
+            "lengthBeats": 0.0,
+            "pitch": 66,
+            "velocity": 46
         },
         {
             "lane": 0,
-            "beat": 111.0635986328125,
-            "lengthBeats": 0.0
+            "beat": 111.06352233886719,
+            "lengthBeats": 0.0,
+            "pitch": 62,
+            "velocity": 68
         },
         {
             "lane": 1,
-            "beat": 111.8543930053711,
-            "lengthBeats": 0.0
+            "beat": 111.85427856445313,
+            "lengthBeats": 0.0,
+            "pitch": 64,
+            "velocity": 60
         },
         {
             "lane": 2,
-            "beat": 112.89270782470703,
-            "lengthBeats": 0.0
+            "beat": 112.8926773071289,
+            "lengthBeats": 0.0,
+            "pitch": 71,
+            "velocity": 59
         },
         {
             "lane": 2,
-            "beat": 115.04354095458985,
-            "lengthBeats": 0.0
+            "beat": 115.04342651367188,
+            "lengthBeats": 0.0,
+            "pitch": 69,
+            "velocity": 81
         },
         {
             "lane": 3,
-            "beat": 116.2912368774414,
-            "lengthBeats": 0.0
+            "beat": 116.29117584228516,
+            "lengthBeats": 0.0,
+            "pitch": 86,
+            "velocity": 36
         },
         {
             "lane": 1,
-            "beat": 117.2405014038086,
-            "lengthBeats": 0.0
+            "beat": 117.24055480957031,
+            "lengthBeats": 0.0,
+            "pitch": 66,
+            "velocity": 68
         },
         {
             "lane": 1,
-            "beat": 118.83406066894531,
-            "lengthBeats": 0.0
+            "beat": 118.83402252197266,
+            "lengthBeats": 0.0,
+            "pitch": 66,
+            "velocity": 79
         },
         {
             "lane": 2,
-            "beat": 120.9789810180664,
-            "lengthBeats": 1.5387020111083985
+            "beat": 120.97901916503906,
+            "lengthBeats": 1.5386366844177247,
+            "pitch": 66,
+            "velocity": 58
         },
         {
             "lane": 2,
-            "beat": 122.94902801513672,
-            "lengthBeats": 0.0
+            "beat": 122.94894409179688,
+            "lengthBeats": 0.0,
+            "pitch": 67,
+            "velocity": 73
         },
         {
             "lane": 1,
-            "beat": 124.4005126953125,
-            "lengthBeats": 0.0
+            "beat": 124.40055847167969,
+            "lengthBeats": 0.0,
+            "pitch": 66,
+            "velocity": 62
         },
         {
             "lane": 0,
-            "beat": 125.48204040527344,
-            "lengthBeats": 0.0
+            "beat": 125.48196411132813,
+            "lengthBeats": 0.0,
+            "pitch": 64,
+            "velocity": 79
         },
         {
             "lane": 0,
-            "beat": 126.14154052734375,
-            "lengthBeats": 0.0
+            "beat": 126.14146423339844,
+            "lengthBeats": 0.0,
+            "pitch": 64,
+            "velocity": 70
         },
         {
             "lane": 1,
             "beat": 127.04305267333985,
-            "lengthBeats": 0.0
+            "lengthBeats": 0.0,
+            "pitch": 61,
+            "velocity": 83
         },
         {
             "lane": 1,
-            "beat": 127.8390121459961,
-            "lengthBeats": 0.0
+            "beat": 127.83904266357422,
+            "lengthBeats": 0.0,
+            "pitch": 64,
+            "velocity": 71
         },
         {
             "lane": 2,
-            "beat": 128.8577423095703,
-            "lengthBeats": 0.0
+            "beat": 128.8578338623047,
+            "lengthBeats": 0.0,
+            "pitch": 66,
+            "velocity": 70
         },
         {
             "lane": 2,
-            "beat": 129.8236846923828,
-            "lengthBeats": 0.0
+            "beat": 129.8237762451172,
+            "lengthBeats": 0.0,
+            "pitch": 66,
+            "velocity": 54
         },
         {
             "lane": 1,
-            "beat": 130.91964721679688,
-            "lengthBeats": 0.0
+            "beat": 130.9197540283203,
+            "lengthBeats": 0.0,
+            "pitch": 66,
+            "velocity": 78
         },
         {
             "lane": 1,
-            "beat": 132.29974365234376,
-            "lengthBeats": 0.0
+            "beat": 132.29966735839845,
+            "lengthBeats": 0.0,
+            "pitch": 64,
+            "velocity": 73
         },
         {
             "lane": 2,
-            "beat": 133.7894744873047,
-            "lengthBeats": 0.0
+            "beat": 133.7893829345703,
+            "lengthBeats": 0.0,
+            "pitch": 66,
+            "velocity": 73
         },
         {
             "lane": 2,
-            "beat": 134.8495330810547,
-            "lengthBeats": 0.0
+            "beat": 134.849609375,
+            "lengthBeats": 0.0,
+            "pitch": 66,
+            "velocity": 61
         },
         {
             "lane": 1,
             "beat": 136.24508666992188,
-            "lengthBeats": 0.0
+            "lengthBeats": 0.0,
+            "pitch": 66,
+            "velocity": 54
         },
         {
             "lane": 3,
-            "beat": 137.31883239746095,
-            "lengthBeats": 0.0
+            "beat": 137.31890869140626,
+            "lengthBeats": 0.0,
+            "pitch": 67,
+            "velocity": 103
         },
         {
             "lane": 3,
-            "beat": 137.98886108398438,
-            "lengthBeats": 1.4770108461380005
+            "beat": 137.98892211914063,
+            "lengthBeats": 1.4770153760910035,
+            "pitch": 67,
+            "velocity": 94
         },
         {
             "lane": 2,
-            "beat": 139.84226989746095,
-            "lengthBeats": 0.0
+            "beat": 139.84234619140626,
+            "lengthBeats": 0.0,
+            "pitch": 66,
+            "velocity": 83
         },
         {
             "lane": 1,
-            "beat": 140.84951782226563,
-            "lengthBeats": 0.0
+            "beat": 140.84959411621095,
+            "lengthBeats": 0.0,
+            "pitch": 64,
+            "velocity": 61
         },
         {
             "lane": 2,
-            "beat": 142.0963134765625,
-            "lengthBeats": 0.0
+            "beat": 142.0962677001953,
+            "lengthBeats": 0.0,
+            "pitch": 65,
+            "velocity": 39
         },
         {
             "lane": 2,
-            "beat": 142.7963409423828,
-            "lengthBeats": 0.0
+            "beat": 142.79623413085938,
+            "lengthBeats": 0.0,
+            "pitch": 66,
+            "velocity": 59
         },
         {
             "lane": 1,
-            "beat": 144.01890563964845,
-            "lengthBeats": 0.0
+            "beat": 144.01876831054688,
+            "lengthBeats": 0.0,
+            "pitch": 64,
+            "velocity": 62
         },
         {
             "lane": 2,
-            "beat": 145.0865020751953,
-            "lengthBeats": 0.0
+            "beat": 145.08657836914063,
+            "lengthBeats": 0.0,
+            "pitch": 66,
+            "velocity": 68
         },
         {
             "lane": 1,
-            "beat": 145.9683380126953,
-            "lengthBeats": 0.0
+            "beat": 145.96827697753907,
+            "lengthBeats": 0.0,
+            "pitch": 66,
+            "velocity": 76
         },
         {
             "lane": 1,
-            "beat": 147.1536865234375,
-            "lengthBeats": 0.0
+            "beat": 147.1536102294922,
+            "lengthBeats": 0.0,
+            "pitch": 66,
+            "velocity": 77
         },
         {
             "lane": 0,
-            "beat": 148.38209533691407,
-            "lengthBeats": 0.0
+            "beat": 148.382080078125,
+            "lengthBeats": 0.0,
+            "pitch": 62,
+            "velocity": 70
         },
         {
             "lane": 1,
-            "beat": 149.19090270996095,
-            "lengthBeats": 0.0
+            "beat": 149.1910400390625,
+            "lengthBeats": 0.0,
+            "pitch": 66,
+            "velocity": 82
         },
         {
             "lane": 1,
-            "beat": 150.12608337402345,
-            "lengthBeats": 0.0
+            "beat": 150.1261749267578,
+            "lengthBeats": 0.0,
+            "pitch": 66,
+            "velocity": 77
         },
         {
             "lane": 0,
-            "beat": 150.9415740966797,
-            "lengthBeats": 0.0
+            "beat": 150.94161987304688,
+            "lengthBeats": 0.0,
+            "pitch": 66,
+            "velocity": 84
         },
         {
             "lane": 0,
-            "beat": 152.34515380859376,
-            "lengthBeats": 0.0
+            "beat": 152.34510803222657,
+            "lengthBeats": 0.0,
+            "pitch": 62,
+            "velocity": 67
         },
         {
             "lane": 3,
-            "beat": 153.26199340820313,
-            "lengthBeats": 0.0
+            "beat": 153.26194763183595,
+            "lengthBeats": 0.0,
+            "pitch": 86,
+            "velocity": 43
         },
         {
             "lane": 0,
-            "beat": 154.28492736816407,
-            "lengthBeats": 0.0
+            "beat": 154.2849884033203,
+            "lengthBeats": 0.0,
+            "pitch": 64,
+            "velocity": 67
         },
         {
             "lane": 3,
-            "beat": 155.1743927001953,
-            "lengthBeats": 0.0
+            "beat": 155.17428588867188,
+            "lengthBeats": 0.0,
+            "pitch": 79,
+            "velocity": 63
         },
         {
             "lane": 1,
-            "beat": 155.8394317626953,
-            "lengthBeats": 0.0
+            "beat": 155.83935546875,
+            "lengthBeats": 0.0,
+            "pitch": 66,
+            "velocity": 71
         },
         {
             "lane": 3,
-            "beat": 156.87709045410157,
-            "lengthBeats": 0.0
+            "beat": 156.8771514892578,
+            "lengthBeats": 0.0,
+            "pitch": 83,
+            "velocity": 37
         },
         {
             "lane": 1,
-            "beat": 158.07691955566407,
-            "lengthBeats": 0.0
+            "beat": 158.0770263671875,
+            "lengthBeats": 0.0,
+            "pitch": 76,
+            "velocity": 47
         },
         {
             "lane": 0,
-            "beat": 158.84121704101563,
-            "lengthBeats": 0.0
+            "beat": 158.84124755859376,
+            "lengthBeats": 0.0,
+            "pitch": 61,
+            "velocity": 39
         },
         {
             "lane": 0,
-            "beat": 159.91168212890626,
-            "lengthBeats": 0.0
+            "beat": 159.91175842285157,
+            "lengthBeats": 0.0,
+            "pitch": 61,
+            "velocity": 61
         },
         {
             "lane": 2,
-            "beat": 160.85430908203126,
-            "lengthBeats": 0.0
+            "beat": 160.854248046875,
+            "lengthBeats": 0.0,
+            "pitch": 78,
+            "velocity": 36
         },
         {
             "lane": 0,
-            "beat": 161.8873748779297,
-            "lengthBeats": 0.0
+            "beat": 161.8872528076172,
+            "lengthBeats": 0.0,
+            "pitch": 66,
+            "velocity": 74
         },
         {
             "lane": 0,
-            "beat": 162.90464782714845,
-            "lengthBeats": 0.0
+            "beat": 162.90460205078126,
+            "lengthBeats": 0.0,
+            "pitch": 66,
+            "velocity": 79
         },
         {
             "lane": 1,
-            "beat": 163.85459899902345,
-            "lengthBeats": 0.0
+            "beat": 163.8546600341797,
+            "lengthBeats": 0.0,
+            "pitch": 64,
+            "velocity": 78
         },
         {
             "lane": 1,
-            "beat": 165.27151489257813,
-            "lengthBeats": 0.0
+            "beat": 165.27145385742188,
+            "lengthBeats": 0.0,
+            "pitch": 66,
+            "velocity": 62
         },
         {
             "lane": 0,
-            "beat": 166.36422729492188,
-            "lengthBeats": 0.0
+            "beat": 166.3643035888672,
+            "lengthBeats": 0.0,
+            "pitch": 66,
+            "velocity": 84
         },
         {
             "lane": 0,
-            "beat": 166.93991088867188,
-            "lengthBeats": 0.0
+            "beat": 166.93997192382813,
+            "lengthBeats": 0.0,
+            "pitch": 66,
+            "velocity": 86
         },
         {
             "lane": 1,
-            "beat": 168.31285095214845,
-            "lengthBeats": 0.0
+            "beat": 168.3128204345703,
+            "lengthBeats": 0.0,
+            "pitch": 66,
+            "velocity": 74
         },
         {
             "lane": 0,
-            "beat": 168.9212188720703,
-            "lengthBeats": 1.6821463108062745
+            "beat": 168.92123413085938,
+            "lengthBeats": 1.6820639371871949,
+            "pitch": 64,
+            "velocity": 61
         },
         {
             "lane": 0,
-            "beat": 171.0043487548828,
-            "lengthBeats": 0.0
+            "beat": 171.0042724609375,
+            "lengthBeats": 0.0,
+            "pitch": 62,
+            "velocity": 65
         },
         {
             "lane": 3,
-            "beat": 171.8777313232422,
-            "lengthBeats": 0.0
+            "beat": 171.87770080566407,
+            "lengthBeats": 0.0,
+            "pitch": 83,
+            "velocity": 50
         },
         {
             "lane": 1,
-            "beat": 173.5285186767578,
-            "lengthBeats": 1.60370934009552
+            "beat": 173.52850341796876,
+            "lengthBeats": 1.6037133932113648,
+            "pitch": 73,
+            "velocity": 64
         },
         {
             "lane": 0,
-            "beat": 175.52618408203126,
-            "lengthBeats": 0.0
+            "beat": 175.526123046875,
+            "lengthBeats": 0.0,
+            "pitch": 59,
+            "velocity": 65
         },
         {
             "lane": 2,
-            "beat": 176.82757568359376,
-            "lengthBeats": 0.0
+            "beat": 176.82752990722657,
+            "lengthBeats": 0.0,
+            "pitch": 78,
+            "velocity": 55
         },
         {
             "lane": 0,
-            "beat": 177.48402404785157,
-            "lengthBeats": 0.0
+            "beat": 177.48406982421876,
+            "lengthBeats": 0.0,
+            "pitch": 66,
+            "velocity": 81
         },
         {
             "lane": 0,
-            "beat": 178.88882446289063,
-            "lengthBeats": 0.0
+            "beat": 178.88873291015626,
+            "lengthBeats": 0.0,
+            "pitch": 66,
+            "velocity": 71
         },
         {
             "lane": 1,
-            "beat": 180.3502655029297,
-            "lengthBeats": 0.0
+            "beat": 180.35035705566407,
+            "lengthBeats": 0.0,
+            "pitch": 62,
+            "velocity": 64
         },
         {
             "lane": 1,
-            "beat": 181.9508514404297,
-            "lengthBeats": 0.0
+            "beat": 181.95098876953126,
+            "lengthBeats": 0.0,
+            "pitch": 66,
+            "velocity": 68
         },
         {
             "lane": 0,
-            "beat": 183.04678344726563,
-            "lengthBeats": 0.0
+            "beat": 183.04685974121095,
+            "lengthBeats": 0.0,
+            "pitch": 66,
+            "velocity": 67
         },
         {
             "lane": 3,
-            "beat": 185.12171936035157,
-            "lengthBeats": 0.0
+            "beat": 185.12167358398438,
+            "lengthBeats": 0.0,
+            "pitch": 86,
+            "velocity": 45
         },
         {
             "lane": 1,
-            "beat": 185.92559814453126,
-            "lengthBeats": 0.0
+            "beat": 185.9256134033203,
+            "lengthBeats": 0.0,
+            "pitch": 79,
+            "velocity": 52
         },
         {
             "lane": 2,
-            "beat": 187.3609161376953,
-            "lengthBeats": 0.0
+            "beat": 187.36097717285157,
+            "lengthBeats": 0.0,
+            "pitch": 79,
+            "velocity": 69
         },
         {
             "lane": 0,
-            "beat": 188.33412170410157,
-            "lengthBeats": 0.0
+            "beat": 188.33409118652345,
+            "lengthBeats": 0.0,
+            "pitch": 66,
+            "velocity": 75
         },
         {
             "lane": 0,
-            "beat": 188.95010375976563,
-            "lengthBeats": 0.0
+            "beat": 188.9500732421875,
+            "lengthBeats": 0.0,
+            "pitch": 61,
+            "velocity": 51
         },
         {
             "lane": 1,
-            "beat": 189.56565856933595,
-            "lengthBeats": 0.0
+            "beat": 189.56568908691407,
+            "lengthBeats": 0.0,
+            "pitch": 64,
+            "velocity": 73
         },
         {
             "lane": 3,
-            "beat": 190.29283142089845,
-            "lengthBeats": 0.0
+            "beat": 190.29286193847657,
+            "lengthBeats": 0.0,
+            "pitch": 76,
+            "velocity": 45
         },
         {
             "lane": 0,
-            "beat": 190.8592529296875,
-            "lengthBeats": 0.0
+            "beat": 190.85919189453126,
+            "lengthBeats": 0.0,
+            "pitch": 61,
+            "velocity": 75
         },
         {
             "lane": 0,
-            "beat": 191.4236297607422,
-            "lengthBeats": 0.0
+            "beat": 191.42355346679688,
+            "lengthBeats": 0.0,
+            "pitch": 61,
+            "velocity": 86
         },
         {
             "lane": 1,
-            "beat": 192.8527069091797,
-            "lengthBeats": 0.0
+            "beat": 192.85264587402345,
+            "lengthBeats": 0.0,
+            "pitch": 66,
+            "velocity": 77
         },
         {
             "lane": 1,
-            "beat": 193.87257385253907,
-            "lengthBeats": 0.0
+            "beat": 193.87252807617188,
+            "lengthBeats": 0.0,
+            "pitch": 66,
+            "velocity": 73
         },
         {
             "lane": 0,
-            "beat": 194.86944580078126,
-            "lengthBeats": 0.0
+            "beat": 194.86935424804688,
+            "lengthBeats": 0.0,
+            "pitch": 66,
+            "velocity": 71
         },
         {
             "lane": 0,
-            "beat": 196.0328369140625,
-            "lengthBeats": 0.0
+            "beat": 196.03294372558595,
+            "lengthBeats": 0.0,
+            "pitch": 64,
+            "velocity": 81
         },
         {
             "lane": 1,
-            "beat": 196.93389892578126,
-            "lengthBeats": 0.0
+            "beat": 196.9340057373047,
+            "lengthBeats": 0.0,
+            "pitch": 66,
+            "velocity": 66
         },
         {
             "lane": 1,
-            "beat": 198.24559020996095,
-            "lengthBeats": 0.0
+            "beat": 198.2455291748047,
+            "lengthBeats": 0.0,
+            "pitch": 66,
+            "velocity": 83
         },
         {
             "lane": 2,
-            "beat": 198.9983367919922,
-            "lengthBeats": 0.0
+            "beat": 198.99839782714845,
+            "lengthBeats": 0.0,
+            "pitch": 66,
+            "velocity": 66
         },
         {
             "lane": 1,
-            "beat": 200.3577423095703,
-            "lengthBeats": 0.0
+            "beat": 200.35769653320313,
+            "lengthBeats": 0.0,
+            "pitch": 66,
+            "velocity": 67
         },
         {
             "lane": 0,
-            "beat": 200.9033660888672,
-            "lengthBeats": 0.0
+            "beat": 200.90338134765626,
+            "lengthBeats": 0.0,
+            "pitch": 64,
+            "velocity": 60
         },
         {
             "lane": 0,
-            "beat": 201.87130737304688,
-            "lengthBeats": 0.0
+            "beat": 201.87139892578126,
+            "lengthBeats": 0.0,
+            "pitch": 64,
+            "velocity": 65
         },
         {
             "lane": 1,
-            "beat": 203.25146484375,
-            "lengthBeats": 0.0
+            "beat": 203.25149536132813,
+            "lengthBeats": 0.0,
+            "pitch": 62,
+            "velocity": 74
         },
         {
             "lane": 1,
-            "beat": 204.4398956298828,
-            "lengthBeats": 0.0
+            "beat": 204.4399871826172,
+            "lengthBeats": 0.0,
+            "pitch": 64,
+            "velocity": 65
         },
         {
             "lane": 0,
-            "beat": 205.1514892578125,
-            "lengthBeats": 0.0
+            "beat": 205.15155029296876,
+            "lengthBeats": 0.0,
+            "pitch": 61,
+            "velocity": 82
         },
         {
             "lane": 2,
-            "beat": 205.8676300048828,
-            "lengthBeats": 0.0
+            "beat": 205.86764526367188,
+            "lengthBeats": 0.0,
+            "pitch": 73,
+            "velocity": 58
         },
         {
             "lane": 0,
-            "beat": 206.8491668701172,
-            "lengthBeats": 1.5931346416473389
+            "beat": 206.84921264648438,
+            "lengthBeats": 1.5930382013320923,
+            "pitch": 61,
+            "velocity": 62
         },
         {
             "lane": 1,
-            "beat": 208.8195037841797,
-            "lengthBeats": 0.0
+            "beat": 208.81951904296876,
+            "lengthBeats": 0.0,
+            "pitch": 66,
+            "velocity": 76
         },
         {
             "lane": 3,
-            "beat": 209.8185577392578,
-            "lengthBeats": 1.5675166845321656
+            "beat": 209.8186492919922,
+            "lengthBeats": 1.5674246549606324,
+            "pitch": 83,
+            "velocity": 76
         },
         {
             "lane": 1,
-            "beat": 211.80966186523438,
-            "lengthBeats": 1.4182263612747193
+            "beat": 211.8095703125,
+            "lengthBeats": 1.4183145761489869,
+            "pitch": 78,
+            "velocity": 63
         },
         {
             "lane": 3,
-            "beat": 213.9232177734375,
-            "lengthBeats": 0.0
+            "beat": 213.92332458496095,
+            "lengthBeats": 0.0,
+            "pitch": 79,
+            "velocity": 68
         },
         {
             "lane": 1,
             "beat": 215.8074951171875,
-            "lengthBeats": 1.8450294733047486
+            "lengthBeats": 1.8450181484222413,
+            "pitch": 74,
+            "velocity": 63
         },
         {
             "lane": 3,
-            "beat": 218.0989227294922,
-            "lengthBeats": 0.0
+            "beat": 218.09889221191407,
+            "lengthBeats": 0.0,
+            "pitch": 81,
+            "velocity": 45
         },
         {
             "lane": 0,
-            "beat": 221.2870635986328,
-            "lengthBeats": 0.0
+            "beat": 221.28697204589845,
+            "lengthBeats": 0.0,
+            "pitch": 71,
+            "velocity": 63
         },
         {
             "lane": 3,
-            "beat": 223.8406219482422,
-            "lengthBeats": 0.0
+            "beat": 223.84063720703126,
+            "lengthBeats": 0.0,
+            "pitch": 78,
+            "velocity": 54
         },
         {
             "lane": 3,
             "beat": 226.07154846191407,
-            "lengthBeats": 1.5856963396072388
+            "lengthBeats": 1.5857372283935547,
+            "pitch": 78,
+            "velocity": 62
         },
         {
             "lane": 1,
-            "beat": 228.34132385253907,
-            "lengthBeats": 0.0
+            "beat": 228.34133911132813,
+            "lengthBeats": 0.0,
+            "pitch": 74,
+            "velocity": 75
         },
         {
             "lane": 1,
-            "beat": 230.4822998046875,
-            "lengthBeats": 0.0
+            "beat": 230.4823760986328,
+            "lengthBeats": 0.0,
+            "pitch": 73,
+            "velocity": 62
         },
         {
             "lane": 0,
-            "beat": 232.66761779785157,
-            "lengthBeats": 0.0
+            "beat": 232.6676025390625,
+            "lengthBeats": 0.0,
+            "pitch": 71,
+            "velocity": 73
         },
         {
             "lane": 3,
-            "beat": 234.12982177734376,
-            "lengthBeats": 0.0
+            "beat": 234.12969970703126,
+            "lengthBeats": 0.0,
+            "pitch": 79,
+            "velocity": 42
         },
         {
             "lane": 1,
-            "beat": 234.7708740234375,
-            "lengthBeats": 0.0
+            "beat": 234.77076721191407,
+            "lengthBeats": 0.0,
+            "pitch": 73,
+            "velocity": 43
         },
         {
             "lane": 0,
-            "beat": 235.93209838867188,
-            "lengthBeats": 0.0
+            "beat": 235.9322052001953,
+            "lengthBeats": 0.0,
+            "pitch": 67,
+            "velocity": 58
         },
         {
             "lane": 2,
-            "beat": 238.0094757080078,
-            "lengthBeats": 0.0
+            "beat": 238.00958251953126,
+            "lengthBeats": 0.0,
+            "pitch": 73,
+            "velocity": 52
         },
         {
             "lane": 3,
-            "beat": 239.0556640625,
-            "lengthBeats": 0.0
+            "beat": 239.05563354492188,
+            "lengthBeats": 0.0,
+            "pitch": 76,
+            "velocity": 52
         },
         {
             "lane": 3,
-            "beat": 241.54605102539063,
-            "lengthBeats": 0.0
+            "beat": 241.54600524902345,
+            "lengthBeats": 0.0,
+            "pitch": 76,
+            "velocity": 69
         },
         {
             "lane": 2,
-            "beat": 242.49681091308595,
-            "lengthBeats": 0.0
+            "beat": 242.4967803955078,
+            "lengthBeats": 0.0,
+            "pitch": 78,
+            "velocity": 47
         },
         {
             "lane": 3,
-            "beat": 243.2574005126953,
-            "lengthBeats": 1.3521934747695923
+            "beat": 243.25743103027345,
+            "lengthBeats": 1.352176547050476,
+            "pitch": 78,
+            "velocity": 52
         },
         {
             "lane": 0,
-            "beat": 245.00390625,
-            "lengthBeats": 1.110960841178894
+            "beat": 245.0039825439453,
+            "lengthBeats": 1.1108407974243165,
+            "pitch": 66,
+            "velocity": 63
         },
         {
             "lane": 2,
-            "beat": 246.87889099121095,
-            "lengthBeats": 0.0
+            "beat": 246.87881469726563,
+            "lengthBeats": 0.0,
+            "pitch": 71,
+            "velocity": 56
         },
         {
             "lane": 3,
-            "beat": 248.9584197998047,
-            "lengthBeats": 0.0
+            "beat": 248.9583740234375,
+            "lengthBeats": 0.0,
+            "pitch": 79,
+            "velocity": 62
         },
         {
             "lane": 0,
-            "beat": 249.86972045898438,
-            "lengthBeats": 0.0
+            "beat": 249.86973571777345,
+            "lengthBeats": 0.0,
+            "pitch": 67,
+            "velocity": 73
         },
         {
             "lane": 0,
-            "beat": 250.88926696777345,
-            "lengthBeats": 0.0
+            "beat": 250.88937377929688,
+            "lengthBeats": 0.0,
+            "pitch": 67,
+            "velocity": 98
         },
         {
             "lane": 1,
-            "beat": 252.24398803710938,
-            "lengthBeats": 0.0
+            "beat": 252.2439727783203,
+            "lengthBeats": 0.0,
+            "pitch": 66,
+            "velocity": 49
         },
         {
             "lane": 3,
-            "beat": 253.2452850341797,
-            "lengthBeats": 0.0
+            "beat": 253.2453155517578,
+            "lengthBeats": 0.0,
+            "pitch": 78,
+            "velocity": 50
         },
         {
             "lane": 1,
-            "beat": 254.1080780029297,
-            "lengthBeats": 0.0
+            "beat": 254.10806274414063,
+            "lengthBeats": 0.0,
+            "pitch": 73,
+            "velocity": 57
         },
         {
             "lane": 2,
-            "beat": 255.0310516357422,
-            "lengthBeats": 0.0
+            "beat": 255.0311279296875,
+            "lengthBeats": 0.0,
+            "pitch": 74,
+            "velocity": 60
         },
         {
             "lane": 0,
-            "beat": 256.32415771484377,
-            "lengthBeats": 0.0
+            "beat": 256.3242492675781,
+            "lengthBeats": 0.0,
+            "pitch": 66,
+            "velocity": 61
         },
         {
             "lane": 0,
             "beat": 257.28936767578127,
-            "lengthBeats": 0.0
+            "lengthBeats": 0.0,
+            "pitch": 66,
+            "velocity": 88
         },
         {
             "lane": 3,
-            "beat": 257.9720764160156,
-            "lengthBeats": 0.0
+            "beat": 257.97198486328127,
+            "lengthBeats": 0.0,
+            "pitch": 78,
+            "velocity": 32
         },
         {
             "lane": 3,
-            "beat": 259.3475036621094,
-            "lengthBeats": 0.0
+            "beat": 259.34735107421877,
+            "lengthBeats": 0.0,
+            "pitch": 78,
+            "velocity": 36
         },
         {
             "lane": 0,
-            "beat": 260.31036376953127,
-            "lengthBeats": 0.0
+            "beat": 260.3102722167969,
+            "lengthBeats": 0.0,
+            "pitch": 66,
+            "velocity": 70
         },
         {
             "lane": 2,
-            "beat": 261.67620849609377,
-            "lengthBeats": 0.0
+            "beat": 261.6762390136719,
+            "lengthBeats": 0.0,
+            "pitch": 74,
+            "velocity": 47
         },
         {
             "lane": 0,
-            "beat": 262.3905029296875,
-            "lengthBeats": 0.0
+            "beat": 262.3904724121094,
+            "lengthBeats": 0.0,
+            "pitch": 67,
+            "velocity": 73
         },
         {
             "lane": 0,
-            "beat": 263.9103698730469,
-            "lengthBeats": 0.0
+            "beat": 263.9104919433594,
+            "lengthBeats": 0.0,
+            "pitch": 66,
+            "velocity": 73
         },
         {
             "lane": 2,
-            "beat": 264.8367919921875,
-            "lengthBeats": 0.0
+            "beat": 264.8368225097656,
+            "lengthBeats": 0.0,
+            "pitch": 71,
+            "velocity": 46
         },
         {
             "lane": 0,
-            "beat": 265.8457946777344,
-            "lengthBeats": 0.0
+            "beat": 265.8458251953125,
+            "lengthBeats": 0.0,
+            "pitch": 64,
+            "velocity": 60
         },
         {
             "lane": 1,
-            "beat": 266.4076843261719,
-            "lengthBeats": 0.0
+            "beat": 266.40771484375,
+            "lengthBeats": 0.0,
+            "pitch": 67,
+            "velocity": 83
         },
         {
             "lane": 2,
-            "beat": 267.26177978515627,
-            "lengthBeats": 1.1419228315353394
+            "beat": 267.2618103027344,
+            "lengthBeats": 1.1418999433517457,
+            "pitch": 73,
+            "velocity": 48
         },
         {
             "lane": 0,
-            "beat": 269.2702331542969,
-            "lengthBeats": 0.0
+            "beat": 269.27020263671877,
+            "lengthBeats": 0.0,
+            "pitch": 64,
+            "velocity": 72
         },
         {
             "lane": 2,
-            "beat": 270.0840148925781,
-            "lengthBeats": 0.0
+            "beat": 270.083984375,
+            "lengthBeats": 0.0,
+            "pitch": 73,
+            "velocity": 57
         },
         {
             "lane": 1,
-            "beat": 272.3714599609375,
-            "lengthBeats": 0.0
+            "beat": 272.3713684082031,
+            "lengthBeats": 0.0,
+            "pitch": 70,
+            "velocity": 53
         },
         {
             "lane": 0,
-            "beat": 273.42828369140627,
-            "lengthBeats": 0.0
+            "beat": 273.4282531738281,
+            "lengthBeats": 0.0,
+            "pitch": 64,
+            "velocity": 61
         },
         {
             "lane": 3,
             "beat": 274.0375061035156,
-            "lengthBeats": 0.0
+            "lengthBeats": 0.0,
+            "pitch": 78,
+            "velocity": 41
         },
         {
             "lane": 1,
             "beat": 274.55206298828127,
-            "lengthBeats": 0.0
+            "lengthBeats": 0.0,
+            "pitch": 66,
+            "velocity": 61
         },
         {
             "lane": 0,
-            "beat": 275.89337158203127,
-            "lengthBeats": 0.0
+            "beat": 275.8934631347656,
+            "lengthBeats": 0.0,
+            "pitch": 62,
+            "velocity": 61
         },
         {
             "lane": 0,
-            "beat": 277.35833740234377,
-            "lengthBeats": 0.0
+            "beat": 277.3583679199219,
+            "lengthBeats": 0.0,
+            "pitch": 62,
+            "velocity": 60
         },
         {
             "lane": 1,
-            "beat": 278.3293151855469,
-            "lengthBeats": 0.0
+            "beat": 278.32940673828127,
+            "lengthBeats": 0.0,
+            "pitch": 66,
+            "velocity": 58
         },
         {
             "lane": 1,
             "beat": 279.2337341308594,
-            "lengthBeats": 0.0
+            "lengthBeats": 0.0,
+            "pitch": 66,
+            "velocity": 69
         },
         {
             "lane": 0,
-            "beat": 280.1100158691406,
-            "lengthBeats": 0.0
+            "beat": 280.110107421875,
+            "lengthBeats": 0.0,
+            "pitch": 66,
+            "velocity": 61
         },
         {
             "lane": 3,
-            "beat": 282.3795471191406,
-            "lengthBeats": 0.0
+            "beat": 282.3795166015625,
+            "lengthBeats": 0.0,
+            "pitch": 79,
+            "velocity": 43
         },
         {
             "lane": 1,
-            "beat": 284.08367919921877,
-            "lengthBeats": 0.0
+            "beat": 284.08355712890627,
+            "lengthBeats": 0.0,
+            "pitch": 67,
+            "velocity": 84
         },
         {
             "lane": 1,
-            "beat": 284.8963317871094,
-            "lengthBeats": 0.0
+            "beat": 284.896240234375,
+            "lengthBeats": 0.0,
+            "pitch": 66,
+            "velocity": 57
         },
         {
             "lane": 0,
-            "beat": 285.95782470703127,
-            "lengthBeats": 0.0
+            "beat": 285.95794677734377,
+            "lengthBeats": 0.0,
+            "pitch": 64,
+            "velocity": 60
         },
         {
             "lane": 0,
             "beat": 286.8512878417969,
-            "lengthBeats": 0.0
+            "lengthBeats": 0.0,
+            "pitch": 59,
+            "velocity": 80
         },
         {
             "lane": 1,
             "beat": 287.9450988769531,
-            "lengthBeats": 0.0
+            "lengthBeats": 0.0,
+            "pitch": 61,
+            "velocity": 65
         },
         {
             "lane": 3,
-            "beat": 289.4996032714844,
-            "lengthBeats": 0.0
+            "beat": 289.49957275390627,
+            "lengthBeats": 0.0,
+            "pitch": 76,
+            "velocity": 69
         },
         {
             "lane": 3,
-            "beat": 290.28076171875,
-            "lengthBeats": 0.0
+            "beat": 290.2806701660156,
+            "lengthBeats": 0.0,
+            "pitch": 78,
+            "velocity": 51
         },
         {
             "lane": 0,
-            "beat": 291.52197265625,
-            "lengthBeats": 0.0
+            "beat": 291.5218505859375,
+            "lengthBeats": 0.0,
+            "pitch": 62,
+            "velocity": 66
         },
         {
             "lane": 1,
-            "beat": 292.3631896972656,
-            "lengthBeats": 0.0
+            "beat": 292.3630676269531,
+            "lengthBeats": 0.0,
+            "pitch": 66,
+            "velocity": 59
         },
         {
             "lane": 0,
-            "beat": 293.3693542480469,
-            "lengthBeats": 0.0
+            "beat": 293.36932373046877,
+            "lengthBeats": 0.0,
+            "pitch": 64,
+            "velocity": 70
         },
         {
             "lane": 3,
-            "beat": 295.2447814941406,
-            "lengthBeats": 0.0
+            "beat": 295.2447509765625,
+            "lengthBeats": 0.0,
+            "pitch": 78,
+            "velocity": 45
         },
         {
             "lane": 1,
             "beat": 296.2459716796875,
-            "lengthBeats": 0.0
+            "lengthBeats": 0.0,
+            "pitch": 66,
+            "velocity": 56
         },
         {
             "lane": 1,
-            "beat": 297.682373046875,
-            "lengthBeats": 0.0
+            "beat": 297.6824035644531,
+            "lengthBeats": 0.0,
+            "pitch": 66,
+            "velocity": 84
         },
         {
             "lane": 3,
-            "beat": 298.2937316894531,
-            "lengthBeats": 0.0
+            "beat": 298.2937927246094,
+            "lengthBeats": 0.0,
+            "pitch": 76,
+            "velocity": 42
         },
         {
             "lane": 1,
-            "beat": 299.8160400390625,
-            "lengthBeats": 0.0
+            "beat": 299.8159484863281,
+            "lengthBeats": 0.0,
+            "pitch": 64,
+            "velocity": 60
         },
         {
             "lane": 0,
-            "beat": 300.6907958984375,
-            "lengthBeats": 0.0
+            "beat": 300.6907043457031,
+            "lengthBeats": 0.0,
+            "pitch": 62,
+            "velocity": 59
         },
         {
             "lane": 1,
-            "beat": 301.58233642578127,
-            "lengthBeats": 0.0
+            "beat": 301.5823059082031,
+            "lengthBeats": 0.0,
+            "pitch": 64,
+            "velocity": 51
         },
         {
             "lane": 0,
-            "beat": 302.1318664550781,
-            "lengthBeats": 0.0
+            "beat": 302.13189697265627,
+            "lengthBeats": 0.0,
+            "pitch": 61,
+            "velocity": 59
         },
         {
             "lane": 0,
-            "beat": 303.0924377441406,
-            "lengthBeats": 0.0
+            "beat": 303.0924987792969,
+            "lengthBeats": 0.0,
+            "pitch": 61,
+            "velocity": 63
         },
         {
             "lane": 1,
-            "beat": 303.9013977050781,
-            "lengthBeats": 1.430675745010376
+            "beat": 303.9013671875,
+            "lengthBeats": 1.4307067394256592,
+            "pitch": 61,
+            "velocity": 56
         },
         {
             "lane": 3,
-            "beat": 306.2400207519531,
-            "lengthBeats": 0.0
+            "beat": 306.239990234375,
+            "lengthBeats": 0.0,
+            "pitch": 78,
+            "velocity": 58
         },
         {
             "lane": 1,
-            "beat": 307.3673400878906,
-            "lengthBeats": 0.0
+            "beat": 307.36737060546877,
+            "lengthBeats": 0.0,
+            "pitch": 66,
+            "velocity": 58
         },
         {
             "lane": 3,
-            "beat": 312.5205078125,
-            "lengthBeats": 0.0
+            "beat": 312.5205993652344,
+            "lengthBeats": 0.0,
+            "pitch": 78,
+            "velocity": 54
         },
         {
             "lane": 2,
-            "beat": 313.45831298828127,
-            "lengthBeats": 0.0
+            "beat": 313.4583740234375,
+            "lengthBeats": 0.0,
+            "pitch": 74,
+            "velocity": 45
         },
         {
             "lane": 3,
-            "beat": 314.0701599121094,
-            "lengthBeats": 0.0
+            "beat": 314.0702209472656,
+            "lengthBeats": 0.0,
+            "pitch": 76,
+            "velocity": 45
         },
         {
             "lane": 3,
-            "beat": 315.2605285644531,
-            "lengthBeats": 0.0
+            "beat": 315.26055908203127,
+            "lengthBeats": 0.0,
+            "pitch": 79,
+            "velocity": 41
         },
         {
             "lane": 2,
-            "beat": 316.1614074707031,
-            "lengthBeats": 0.0
+            "beat": 316.161376953125,
+            "lengthBeats": 0.0,
+            "pitch": 79,
+            "velocity": 70
         },
         {
             "lane": 2,
             "beat": 317.3854675292969,
-            "lengthBeats": 0.0
+            "lengthBeats": 0.0,
+            "pitch": 78,
+            "velocity": 53
         },
         {
             "lane": 1,
-            "beat": 318.1461181640625,
-            "lengthBeats": 0.0
+            "beat": 318.1460266113281,
+            "lengthBeats": 0.0,
+            "pitch": 76,
+            "velocity": 35
         },
         {
             "lane": 3,
-            "beat": 322.41754150390627,
-            "lengthBeats": 0.0
+            "beat": 322.4176025390625,
+            "lengthBeats": 0.0,
+            "pitch": 78,
+            "velocity": 44
         },
         {
             "lane": 3,
             "beat": 324.8307189941406,
-            "lengthBeats": 0.0
+            "lengthBeats": 0.0,
+            "pitch": 78,
+            "velocity": 55
         },
         {
             "lane": 0,
-            "beat": 325.94635009765627,
-            "lengthBeats": 0.0
+            "beat": 325.9464111328125,
+            "lengthBeats": 0.0,
+            "pitch": 64,
+            "velocity": 62
         },
         {
             "lane": 1,
             "beat": 326.6278991699219,
-            "lengthBeats": 0.0
+            "lengthBeats": 0.0,
+            "pitch": 66,
+            "velocity": 54
         },
         {
             "lane": 3,
             "beat": 327.2219543457031,
-            "lengthBeats": 0.0
+            "lengthBeats": 0.0,
+            "pitch": 78,
+            "velocity": 52
         },
         {
             "lane": 3,
-            "beat": 328.4532470703125,
-            "lengthBeats": 0.0
+            "beat": 328.4533386230469,
+            "lengthBeats": 0.0,
+            "pitch": 78,
+            "velocity": 53
         },
         {
             "lane": 1,
-            "beat": 329.1293029785156,
-            "lengthBeats": 0.0
+            "beat": 329.1293640136719,
+            "lengthBeats": 0.0,
+            "pitch": 66,
+            "velocity": 32
         },
         {
             "lane": 0,
-            "beat": 330.0798034667969,
-            "lengthBeats": 0.0
+            "beat": 330.0798645019531,
+            "lengthBeats": 0.0,
+            "pitch": 61,
+            "velocity": 69
         },
         {
             "lane": 1,
-            "beat": 331.09039306640627,
-            "lengthBeats": 0.0
+            "beat": 331.0904235839844,
+            "lengthBeats": 0.0,
+            "pitch": 64,
+            "velocity": 46
         },
         {
             "lane": 0,
-            "beat": 332.096435546875,
-            "lengthBeats": 1.2414510250091553
+            "beat": 332.0964660644531,
+            "lengthBeats": 1.2414032220840455,
+            "pitch": 62,
+            "velocity": 64
         },
         {
             "lane": 3,
-            "beat": 334.0442199707031,
-            "lengthBeats": 0.0
+            "beat": 334.04412841796877,
+            "lengthBeats": 0.0,
+            "pitch": 76,
+            "velocity": 48
         },
         {
             "lane": 2,
-            "beat": 335.0083312988281,
-            "lengthBeats": 0.0
+            "beat": 335.00830078125,
+            "lengthBeats": 0.0,
+            "pitch": 73,
+            "velocity": 71
         },
         {
             "lane": 0,
-            "beat": 337.92498779296877,
-            "lengthBeats": 0.0
+            "beat": 337.9248962402344,
+            "lengthBeats": 0.0,
+            "pitch": 62,
+            "velocity": 63
         },
         {
             "lane": 2,
-            "beat": 338.8779602050781,
-            "lengthBeats": 0.0
+            "beat": 338.87786865234377,
+            "lengthBeats": 0.0,
+            "pitch": 74,
+            "velocity": 46
         },
         {
             "lane": 3,
-            "beat": 339.83270263671877,
-            "lengthBeats": 0.0
+            "beat": 339.832763671875,
+            "lengthBeats": 0.0,
+            "pitch": 85,
+            "velocity": 44
         },
         {
             "lane": 0,
-            "beat": 341.6601867675781,
-            "lengthBeats": 0.0
+            "beat": 341.6603088378906,
+            "lengthBeats": 0.0,
+            "pitch": 64,
+            "velocity": 62
         },
         {
             "lane": 0,
-            "beat": 343.83294677734377,
-            "lengthBeats": 1.0474334955215455
+            "beat": 343.8330078125,
+            "lengthBeats": 1.047279953956604,
+            "pitch": 64,
+            "velocity": 54
         },
         {
             "lane": 1,
-            "beat": 345.2764587402344,
-            "lengthBeats": 0.0
+            "beat": 345.2763671875,
+            "lengthBeats": 0.0,
+            "pitch": 62,
+            "velocity": 75
         },
         {
             "lane": 1,
-            "beat": 345.84002685546877,
-            "lengthBeats": 1.1288243532180787
+            "beat": 345.8399658203125,
+            "lengthBeats": 1.1289557218551636,
+            "pitch": 66,
+            "velocity": 75
         },
         {
             "lane": 2,
-            "beat": 350.3413391113281,
-            "lengthBeats": 0.0
+            "beat": 350.3412780761719,
+            "lengthBeats": 0.0,
+            "pitch": 67,
+            "velocity": 43
         },
         {
             "lane": 3,
-            "beat": 351.87664794921877,
-            "lengthBeats": 0.0
+            "beat": 351.8765563964844,
+            "lengthBeats": 0.0,
+            "pitch": 74,
+            "velocity": 54
         },
         {
             "lane": 2,
-            "beat": 352.87359619140627,
-            "lengthBeats": 0.0
+            "beat": 352.8736572265625,
+            "lengthBeats": 0.0,
+            "pitch": 73,
+            "velocity": 66
         },
         {
             "lane": 2,
-            "beat": 353.4239501953125,
-            "lengthBeats": 0.0
+            "beat": 353.4239807128906,
+            "lengthBeats": 0.0,
+            "pitch": 73,
+            "velocity": 81
         },
         {
             "lane": 3,
-            "beat": 355.3063049316406,
-            "lengthBeats": 0.0
+            "beat": 355.3062744140625,
+            "lengthBeats": 0.0,
+            "pitch": 73,
+            "velocity": 42
         },
         {
             "lane": 3,
-            "beat": 355.8534851074219,
-            "lengthBeats": 0.0
+            "beat": 355.8533935546875,
+            "lengthBeats": 0.0,
+            "pitch": 73,
+            "velocity": 60
         },
         {
             "lane": 2,
-            "beat": 357.90765380859377,
-            "lengthBeats": 0.0
+            "beat": 357.9076232910156,
+            "lengthBeats": 0.0,
+            "pitch": 74,
+            "velocity": 62
         },
         {
             "lane": 1,
-            "beat": 360.3746032714844,
-            "lengthBeats": 0.0
+            "beat": 360.37457275390627,
+            "lengthBeats": 0.0,
+            "pitch": 73,
+            "velocity": 75
         },
         {
             "lane": 0,
-            "beat": 361.0758361816406,
-            "lengthBeats": 0.0
+            "beat": 361.0758056640625,
+            "lengthBeats": 0.0,
+            "pitch": 71,
+            "velocity": 82
         },
         {
             "lane": 2,
-            "beat": 362.53668212890627,
-            "lengthBeats": 1.1101315021514893
+            "beat": 362.5366516113281,
+            "lengthBeats": 1.1101731061935425,
+            "pitch": 76,
+            "velocity": 49
         },
         {
             "lane": 1,
-            "beat": 364.0054931640625,
-            "lengthBeats": 0.0
+            "beat": 364.00555419921877,
+            "lengthBeats": 0.0,
+            "pitch": 74,
+            "velocity": 48
         },
         {
             "lane": 1,
             "beat": 364.6645202636719,
-            "lengthBeats": 0.0
+            "lengthBeats": 0.0,
+            "pitch": 74,
+            "velocity": 60
         },
         {
             "lane": 0,
-            "beat": 365.8818664550781,
-            "lengthBeats": 0.0
+            "beat": 365.88177490234377,
+            "lengthBeats": 0.0,
+            "pitch": 73,
+            "velocity": 65
         },
         {
             "lane": 1,
-            "beat": 367.294921875,
-            "lengthBeats": 0.0
+            "beat": 367.2949523925781,
+            "lengthBeats": 0.0,
+            "pitch": 73,
+            "velocity": 88
         },
         {
             "lane": 2,
-            "beat": 371.39166259765627,
-            "lengthBeats": 0.0
+            "beat": 371.3916931152344,
+            "lengthBeats": 0.0,
+            "pitch": 74,
+            "velocity": 71
         },
         {
             "lane": 3,
-            "beat": 372.45281982421877,
-            "lengthBeats": 0.0
+            "beat": 372.4527587890625,
+            "lengthBeats": 0.0,
+            "pitch": 86,
+            "velocity": 47
         },
         {
             "lane": 1,
-            "beat": 373.6335144042969,
-            "lengthBeats": 0.0
+            "beat": 373.6334533691406,
+            "lengthBeats": 0.0,
+            "pitch": 73,
+            "velocity": 67
         },
         {
             "lane": 3,
-            "beat": 374.5638122558594,
-            "lengthBeats": 0.0
+            "beat": 374.56378173828127,
+            "lengthBeats": 0.0,
+            "pitch": 74,
+            "velocity": 83
         },
         {
             "lane": 2,
-            "beat": 377.10247802734377,
-            "lengthBeats": 0.0
+            "beat": 377.1024475097656,
+            "lengthBeats": 0.0,
+            "pitch": 73,
+            "velocity": 74
         },
         {
             "lane": 2,
             "beat": 381.4300537109375,
-            "lengthBeats": 0.0
+            "lengthBeats": 0.0,
+            "pitch": 73,
+            "velocity": 45
         },
         {
             "lane": 0,
-            "beat": 383.0152893066406,
-            "lengthBeats": 0.0
+            "beat": 383.0151672363281,
+            "lengthBeats": 0.0,
+            "pitch": 64,
+            "velocity": 54
         },
         {
             "lane": 1,
-            "beat": 383.9002685546875,
-            "lengthBeats": 1.1481643915176392
+            "beat": 383.9001770019531,
+            "lengthBeats": 1.1483131647109986,
+            "pitch": 69,
+            "velocity": 73
         },
         {
             "lane": 0,
-            "beat": 385.4175720214844,
-            "lengthBeats": 0.0
+            "beat": 385.4176025390625,
+            "lengthBeats": 0.0,
+            "pitch": 67,
+            "velocity": 78
         },
         {
             "lane": 2,
-            "beat": 387.08367919921877,
-            "lengthBeats": 1.846009373664856
+            "beat": 387.0836486816406,
+            "lengthBeats": 1.8461436033248902,
+            "pitch": 74,
+            "velocity": 52
         },
         {
             "lane": 0,
-            "beat": 389.9999084472656,
-            "lengthBeats": 1.0187804698944092
+            "beat": 389.9998779296875,
+            "lengthBeats": 1.0187627077102662,
+            "pitch": 67,
+            "velocity": 64
         },
         {
             "lane": 1,
-            "beat": 391.4270935058594,
-            "lengthBeats": 0.0
+            "beat": 391.4270324707031,
+            "lengthBeats": 0.0,
+            "pitch": 69,
+            "velocity": 62
         },
         {
             "lane": 2,
-            "beat": 392.0590515136719,
-            "lengthBeats": 0.0
+            "beat": 392.0589599609375,
+            "lengthBeats": 0.0,
+            "pitch": 71,
+            "velocity": 64
         },
         {
             "lane": 2,
-            "beat": 393.55340576171877,
-            "lengthBeats": 0.0
+            "beat": 393.5533752441406,
+            "lengthBeats": 0.0,
+            "pitch": 74,
+            "velocity": 68
         },
         {
             "lane": 3,
-            "beat": 394.16876220703127,
-            "lengthBeats": 0.0
+            "beat": 394.1686706542969,
+            "lengthBeats": 0.0,
+            "pitch": 79,
+            "velocity": 57
         },
         {
             "lane": 3,
-            "beat": 394.9339294433594,
-            "lengthBeats": 1.2134895324707032
+            "beat": 394.9339599609375,
+            "lengthBeats": 1.2135334014892579,
+            "pitch": 79,
+            "velocity": 69
         },
         {
             "lane": 0,
-            "beat": 396.5151062011719,
-            "lengthBeats": 0.0
+            "beat": 396.51513671875,
+            "lengthBeats": 0.0,
+            "pitch": 64,
+            "velocity": 77
         },
         {
             "lane": 2,
-            "beat": 397.0572204589844,
-            "lengthBeats": 1.3432294130325318
+            "beat": 397.05718994140627,
+            "lengthBeats": 1.343192458152771,
+            "pitch": 71,
+            "velocity": 56
         },
         {
             "lane": 2,
-            "beat": 398.7879638671875,
-            "lengthBeats": 0.0
+            "beat": 398.7878723144531,
+            "lengthBeats": 0.0,
+            "pitch": 71,
+            "velocity": 70
         },
         {
             "lane": 1,
-            "beat": 399.5942687988281,
-            "lengthBeats": 0.0
+            "beat": 399.59417724609377,
+            "lengthBeats": 0.0,
+            "pitch": 71,
+            "velocity": 86
         },
         {
             "lane": 1,
-            "beat": 400.60382080078127,
-            "lengthBeats": 0.0
+            "beat": 400.6037902832031,
+            "lengthBeats": 0.0,
+            "pitch": 70,
+            "velocity": 72
         },
         {
             "lane": 0,
-            "beat": 401.8780517578125,
-            "lengthBeats": 0.0
+            "beat": 401.8781433105469,
+            "lengthBeats": 0.0,
+            "pitch": 66,
+            "velocity": 57
         },
         {
             "lane": 0,
-            "beat": 402.48211669921877,
-            "lengthBeats": 0.0
+            "beat": 402.4821472167969,
+            "lengthBeats": 0.0,
+            "pitch": 66,
+            "velocity": 63
         },
         {
             "lane": 3,
-            "beat": 403.8297119140625,
-            "lengthBeats": 0.0
+            "beat": 403.8298034667969,
+            "lengthBeats": 0.0,
+            "pitch": 85,
+            "velocity": 38
         },
         {
             "lane": 0,
             "beat": 406.50494384765627,
-            "lengthBeats": 0.0
+            "lengthBeats": 0.0,
+            "pitch": 64,
+            "velocity": 77
         },
         {
             "lane": 0,
-            "beat": 406.9795227050781,
-            "lengthBeats": 0.0
+            "beat": 406.9795837402344,
+            "lengthBeats": 0.0,
+            "pitch": 64,
+            "velocity": 44
         },
         {
             "lane": 1,
-            "beat": 407.83013916015627,
-            "lengthBeats": 1.8192092180252076
+            "beat": 407.830078125,
+            "lengthBeats": 1.8192726373672486,
+            "pitch": 64,
+            "velocity": 59
         },
         {
             "lane": 1,
-            "beat": 410.4925842285156,
-            "lengthBeats": 0.0
+            "beat": 410.4925537109375,
+            "lengthBeats": 0.0,
+            "pitch": 66,
+            "velocity": 57
         },
         {
             "lane": 3,
-            "beat": 411.977294921875,
-            "lengthBeats": 0.0
+            "beat": 411.9771728515625,
+            "lengthBeats": 0.0,
+            "pitch": 83,
+            "velocity": 40
         },
         {
             "lane": 1,
-            "beat": 413.25372314453127,
-            "lengthBeats": 0.0
+            "beat": 413.2537841796875,
+            "lengthBeats": 0.0,
+            "pitch": 71,
+            "velocity": 43
         },
         {
             "lane": 2,
-            "beat": 414.1784362792969,
-            "lengthBeats": 0.0
+            "beat": 414.1784973144531,
+            "lengthBeats": 0.0,
+            "pitch": 71,
+            "velocity": 52
         },
         {
             "lane": 0,
-            "beat": 414.7808532714844,
-            "lengthBeats": 0.0
+            "beat": 414.7808837890625,
+            "lengthBeats": 0.0,
+            "pitch": 64,
+            "velocity": 56
         },
         {
             "lane": 1,
-            "beat": 415.8373718261719,
-            "lengthBeats": 0.0
+            "beat": 415.8374328613281,
+            "lengthBeats": 0.0,
+            "pitch": 66,
+            "velocity": 52
         },
         {
             "lane": 2,
-            "beat": 417.3098449707031,
-            "lengthBeats": 0.0
+            "beat": 417.30987548828127,
+            "lengthBeats": 0.0,
+            "pitch": 73,
+            "velocity": 84
         },
         {
             "lane": 0,
             "beat": 417.9786376953125,
-            "lengthBeats": 0.0
+            "lengthBeats": 0.0,
+            "pitch": 66,
+            "velocity": 65
         },
         {
             "lane": 2,
-            "beat": 418.89300537109377,
-            "lengthBeats": 0.0
+            "beat": 418.8929138183594,
+            "lengthBeats": 0.0,
+            "pitch": 74,
+            "velocity": 48
         },
         {
             "lane": 2,
-            "beat": 420.3030700683594,
-            "lengthBeats": 0.0
+            "beat": 420.30303955078127,
+            "lengthBeats": 0.0,
+            "pitch": 74,
+            "velocity": 69
         },
         {
             "lane": 1,
-            "beat": 420.89013671875,
-            "lengthBeats": 0.0
+            "beat": 420.8900451660156,
+            "lengthBeats": 0.0,
+            "pitch": 73,
+            "velocity": 54
         },
         {
             "lane": 0,
-            "beat": 422.091552734375,
-            "lengthBeats": 0.0
+            "beat": 422.0915222167969,
+            "lengthBeats": 0.0,
+            "pitch": 64,
+            "velocity": 98
         },
         {
             "lane": 0,
-            "beat": 422.7621154785156,
-            "lengthBeats": 0.0
+            "beat": 422.76220703125,
+            "lengthBeats": 0.0,
+            "pitch": 64,
+            "velocity": 53
         },
         {
             "lane": 1,
-            "beat": 423.87548828125,
-            "lengthBeats": 1.2322736978530884
+            "beat": 423.8755187988281,
+            "lengthBeats": 1.232309341430664,
+            "pitch": 64,
+            "velocity": 55
         },
         {
             "lane": 3,
-            "beat": 425.96148681640627,
-            "lengthBeats": 0.0
+            "beat": 425.9615173339844,
+            "lengthBeats": 0.0,
+            "pitch": 86,
+            "velocity": 40
         },
         {
             "lane": 1,
-            "beat": 426.728515625,
-            "lengthBeats": 0.0
+            "beat": 426.7284851074219,
+            "lengthBeats": 0.0,
+            "pitch": 67,
+            "velocity": 78
         },
         {
             "lane": 2,
-            "beat": 428.34552001953127,
-            "lengthBeats": 0.0
+            "beat": 428.345458984375,
+            "lengthBeats": 0.0,
+            "pitch": 71,
+            "velocity": 67
         },
         {
             "lane": 2,
-            "beat": 429.9554138183594,
-            "lengthBeats": 0.0
+            "beat": 429.9554748535156,
+            "lengthBeats": 0.0,
+            "pitch": 73,
+            "velocity": 59
         },
         {
             "lane": 1,
             "beat": 430.9967956542969,
-            "lengthBeats": 0.0
+            "lengthBeats": 0.0,
+            "pitch": 70,
+            "velocity": 55
         },
         {
             "lane": 0,
-            "beat": 431.81719970703127,
-            "lengthBeats": 0.0
+            "beat": 431.8172607421875,
+            "lengthBeats": 0.0,
+            "pitch": 66,
+            "velocity": 90
         },
         {
             "lane": 3,
-            "beat": 433.86566162109377,
-            "lengthBeats": 0.0
+            "beat": 433.8655700683594,
+            "lengthBeats": 0.0,
+            "pitch": 78,
+            "velocity": 61
         },
         {
             "lane": 3,
-            "beat": 435.9384460449219,
-            "lengthBeats": 0.0
+            "beat": 435.9385681152344,
+            "lengthBeats": 0.0,
+            "pitch": 78,
+            "velocity": 56
         },
         {
             "lane": 1,
             "beat": 436.93218994140627,
-            "lengthBeats": 0.0
+            "lengthBeats": 0.0,
+            "pitch": 73,
+            "velocity": 53
         },
         {
             "lane": 3,
-            "beat": 437.92950439453127,
-            "lengthBeats": 0.0
+            "beat": 437.9295959472656,
+            "lengthBeats": 0.0,
+            "pitch": 78,
+            "velocity": 83
         },
         {
             "lane": 1,
-            "beat": 439.02764892578127,
-            "lengthBeats": 0.0
+            "beat": 439.027587890625,
+            "lengthBeats": 0.0,
+            "pitch": 71,
+            "velocity": 69
         },
         {
             "lane": 1,
-            "beat": 440.2790832519531,
-            "lengthBeats": 0.0
+            "beat": 440.2790222167969,
+            "lengthBeats": 0.0,
+            "pitch": 71,
+            "velocity": 72
         },
         {
             "lane": 0,
             "beat": 441.23956298828127,
-            "lengthBeats": 0.0
+            "lengthBeats": 0.0,
+            "pitch": 67,
+            "velocity": 98
         },
         {
             "lane": 3,
-            "beat": 442.47052001953127,
-            "lengthBeats": 0.0
+            "beat": 442.4705505371094,
+            "lengthBeats": 0.0,
+            "pitch": 78,
+            "velocity": 66
         },
         {
             "lane": 0,
             "beat": 443.1698913574219,
-            "lengthBeats": 0.0
+            "lengthBeats": 0.0,
+            "pitch": 67,
+            "velocity": 94
         },
         {
             "lane": 1,
-            "beat": 443.85943603515627,
-            "lengthBeats": 0.0
+            "beat": 443.859375,
+            "lengthBeats": 0.0,
+            "pitch": 71,
+            "velocity": 39
         },
         {
             "lane": 3,
-            "beat": 445.26507568359377,
-            "lengthBeats": 0.0
+            "beat": 445.2651062011719,
+            "lengthBeats": 0.0,
+            "pitch": 78,
+            "velocity": 56
         },
         {
             "lane": 1,
-            "beat": 445.9082336425781,
-            "lengthBeats": 2.4416043758392336
+            "beat": 445.90826416015627,
+            "lengthBeats": 2.441615581512451,
+            "pitch": 73,
+            "velocity": 68
         },
         {
             "lane": 2,
-            "beat": 448.8318786621094,
-            "lengthBeats": 0.0
+            "beat": 448.8319396972656,
+            "lengthBeats": 0.0,
+            "pitch": 74,
+            "velocity": 71
         },
         {
             "lane": 2,
             "beat": 449.3672790527344,
-            "lengthBeats": 0.0
+            "lengthBeats": 0.0,
+            "pitch": 73,
+            "velocity": 45
         },
         {
             "lane": 1,
-            "beat": 449.9708557128906,
-            "lengthBeats": 0.0
+            "beat": 449.97076416015627,
+            "lengthBeats": 0.0,
+            "pitch": 71,
+            "velocity": 70
         },
         {
             "lane": 2,
-            "beat": 451.87274169921877,
-            "lengthBeats": 0.0
+            "beat": 451.872802734375,
+            "lengthBeats": 0.0,
+            "pitch": 73,
+            "velocity": 57
         },
         {
             "lane": 0,
-            "beat": 452.85760498046877,
-            "lengthBeats": 0.0
+            "beat": 452.8575439453125,
+            "lengthBeats": 0.0,
+            "pitch": 64,
+            "velocity": 82
         },
         {
             "lane": 3,
-            "beat": 453.8472900390625,
-            "lengthBeats": 0.0
+            "beat": 453.84735107421877,
+            "lengthBeats": 0.0,
+            "pitch": 86,
+            "velocity": 50
         },
         {
             "lane": 0,
-            "beat": 454.3879089355469,
-            "lengthBeats": 0.0
+            "beat": 454.38800048828127,
+            "lengthBeats": 0.0,
+            "pitch": 64,
+            "velocity": 102
         },
         {
             "lane": 0,
-            "beat": 455.0284118652344,
-            "lengthBeats": 0.0
+            "beat": 455.0284729003906,
+            "lengthBeats": 0.0,
+            "pitch": 64,
+            "velocity": 104
         },
         {
             "lane": 3,
-            "beat": 456.29296875,
-            "lengthBeats": 1.1256582736968995
+            "beat": 456.2929382324219,
+            "lengthBeats": 1.1257041692733765,
+            "pitch": 78,
+            "velocity": 51
         },
         {
             "lane": 1,
-            "beat": 458.09686279296877,
-            "lengthBeats": 0.0
+            "beat": 458.0968017578125,
+            "lengthBeats": 0.0,
+            "pitch": 67,
+            "velocity": 79
         },
         {
             "lane": 1,
-            "beat": 458.978759765625,
-            "lengthBeats": 0.0
+            "beat": 458.97869873046877,
+            "lengthBeats": 0.0,
+            "pitch": 67,
+            "velocity": 89
         },
         {
             "lane": 3,
-            "beat": 460.41461181640627,
-            "lengthBeats": 0.0
+            "beat": 460.4147033691406,
+            "lengthBeats": 0.0,
+            "pitch": 74,
+            "velocity": 38
         },
         {
             "lane": 0,
-            "beat": 461.13336181640627,
-            "lengthBeats": 0.0
+            "beat": 461.1334228515625,
+            "lengthBeats": 0.0,
+            "pitch": 64,
+            "velocity": 79
         },
         {
             "lane": 1,
-            "beat": 462.2341613769531,
-            "lengthBeats": 0.0
+            "beat": 462.2340393066406,
+            "lengthBeats": 0.0,
+            "pitch": 66,
+            "velocity": 35
         },
         {
             "lane": 2,
-            "beat": 463.47967529296877,
-            "lengthBeats": 0.0
+            "beat": 463.4795837402344,
+            "lengthBeats": 0.0,
+            "pitch": 71,
+            "velocity": 38
         },
         {
             "lane": 3,
-            "beat": 465.0763854980469,
-            "lengthBeats": 0.0
+            "beat": 465.0763244628906,
+            "lengthBeats": 0.0,
+            "pitch": 74,
+            "velocity": 47
         },
         {
             "lane": 3,
             "beat": 466.18402099609377,
-            "lengthBeats": 0.0
+            "lengthBeats": 0.0,
+            "pitch": 78,
+            "velocity": 57
         },
         {
             "lane": 2,
-            "beat": 466.71661376953127,
-            "lengthBeats": 0.0
+            "beat": 466.7166442871094,
+            "lengthBeats": 0.0,
+            "pitch": 78,
+            "velocity": 42
         },
         {
             "lane": 3,
-            "beat": 468.2391357421875,
-            "lengthBeats": 0.0
+            "beat": 468.2391662597656,
+            "lengthBeats": 0.0,
+            "pitch": 78,
+            "velocity": 48
         },
         {
             "lane": 0,
-            "beat": 468.924560546875,
-            "lengthBeats": 0.0
+            "beat": 468.9244689941406,
+            "lengthBeats": 0.0,
+            "pitch": 62,
+            "velocity": 41
         },
         {
             "lane": 1,
-            "beat": 471.1743469238281,
-            "lengthBeats": 0.0
+            "beat": 471.1742858886719,
+            "lengthBeats": 0.0,
+            "pitch": 66,
+            "velocity": 69
         },
         {
             "lane": 0,
-            "beat": 472.0002746582031,
-            "lengthBeats": 0.0
+            "beat": 472.0001525878906,
+            "lengthBeats": 0.0,
+            "pitch": 62,
+            "velocity": 62
         },
         {
             "lane": 0,
             "beat": 472.6466979980469,
-            "lengthBeats": 0.0
+            "lengthBeats": 0.0,
+            "pitch": 62,
+            "velocity": 53
         },
         {
             "lane": 1,
             "beat": 473.42669677734377,
-            "lengthBeats": 0.0
+            "lengthBeats": 0.0,
+            "pitch": 61,
+            "velocity": 57
         },
         {
             "lane": 3,
-            "beat": 474.1335144042969,
-            "lengthBeats": 0.0
+            "beat": 474.1334533691406,
+            "lengthBeats": 0.0,
+            "pitch": 79,
+            "velocity": 44
         },
         {
             "lane": 0,
-            "beat": 475.5361328125,
-            "lengthBeats": 0.0
+            "beat": 475.53619384765627,
+            "lengthBeats": 0.0,
+            "pitch": 64,
+            "velocity": 75
         },
         {
             "lane": 3,
-            "beat": 476.0801696777344,
-            "lengthBeats": 0.0
+            "beat": 476.08026123046877,
+            "lengthBeats": 0.0,
+            "pitch": 79,
+            "velocity": 51
         },
         {
             "lane": 3,
-            "beat": 477.18719482421877,
-            "lengthBeats": 0.0
+            "beat": 477.1871337890625,
+            "lengthBeats": 0.0,
+            "pitch": 78,
+            "velocity": 58
         },
         {
             "lane": 0,
-            "beat": 478.11517333984377,
-            "lengthBeats": 0.0
+            "beat": 478.1151428222656,
+            "lengthBeats": 0.0,
+            "pitch": 61,
+            "velocity": 36
         },
         {
             "lane": 1,
-            "beat": 479.43695068359377,
-            "lengthBeats": 0.0
+            "beat": 479.4369812011719,
+            "lengthBeats": 0.0,
+            "pitch": 66,
+            "velocity": 43
         },
         {
             "lane": 1,
-            "beat": 480.8069152832031,
-            "lengthBeats": 0.0
+            "beat": 480.8069763183594,
+            "lengthBeats": 0.0,
+            "pitch": 66,
+            "velocity": 45
         },
         {
             "lane": 3,
             "beat": 481.84649658203127,
-            "lengthBeats": 0.0
+            "lengthBeats": 0.0,
+            "pitch": 78,
+            "velocity": 40
         },
         {
             "lane": 0,
-            "beat": 482.6385192871094,
-            "lengthBeats": 0.0
+            "beat": 482.6385498046875,
+            "lengthBeats": 0.0,
+            "pitch": 62,
+            "velocity": 67
         },
         {
             "lane": 1,
-            "beat": 483.842529296875,
-            "lengthBeats": 0.0
+            "beat": 483.84259033203127,
+            "lengthBeats": 0.0,
+            "pitch": 66,
+            "velocity": 55
         },
         {
             "lane": 0,
-            "beat": 485.0690002441406,
-            "lengthBeats": 0.0
+            "beat": 485.0688781738281,
+            "lengthBeats": 0.0,
+            "pitch": 64,
+            "velocity": 64
         },
         {
             "lane": 0,
-            "beat": 485.6544494628906,
-            "lengthBeats": 0.0
+            "beat": 485.6544189453125,
+            "lengthBeats": 0.0,
+            "pitch": 64,
+            "velocity": 66
         },
         {
             "lane": 3,
             "beat": 487.0914306640625,
-            "lengthBeats": 0.0
+            "lengthBeats": 0.0,
+            "pitch": 78,
+            "velocity": 38
         },
         {
             "lane": 1,
             "beat": 487.86358642578127,
-            "lengthBeats": 0.0
+            "lengthBeats": 0.0,
+            "pitch": 66,
+            "velocity": 64
         },
         {
             "lane": 0,
             "beat": 489.3463134765625,
-            "lengthBeats": 0.0
+            "lengthBeats": 0.0,
+            "pitch": 64,
+            "velocity": 46
         },
         {
             "lane": 0,
             "beat": 490.5137023925781,
-            "lengthBeats": 0.0
+            "lengthBeats": 0.0,
+            "pitch": 64,
+            "velocity": 50
         },
         {
             "lane": 1,
-            "beat": 491.6895751953125,
-            "lengthBeats": 0.0
+            "beat": 491.6896667480469,
+            "lengthBeats": 0.0,
+            "pitch": 64,
+            "velocity": 70
         },
         {
             "lane": 0,
             "beat": 493.220458984375,
-            "lengthBeats": 0.0
+            "lengthBeats": 0.0,
+            "pitch": 62,
+            "velocity": 66
         },
         {
             "lane": 1,
-            "beat": 494.4697570800781,
-            "lengthBeats": 0.0
+            "beat": 494.46966552734377,
+            "lengthBeats": 0.0,
+            "pitch": 64,
+            "velocity": 59
         },
         {
             "lane": 0,
-            "beat": 495.6175537109375,
-            "lengthBeats": 0.0
+            "beat": 495.61761474609377,
+            "lengthBeats": 0.0,
+            "pitch": 61,
+            "velocity": 63
         },
         {
             "lane": 2,
             "beat": 496.3923034667969,
-            "lengthBeats": 1.167636513710022
+            "lengthBeats": 1.1675140857696534,
+            "pitch": 73,
+            "velocity": 41
         },
         {
             "lane": 0,
-            "beat": 498.0030212402344,
-            "lengthBeats": 0.0
+            "beat": 498.0029296875,
+            "lengthBeats": 0.0,
+            "pitch": 61,
+            "velocity": 87
         },
         {
             "lane": 1,
-            "beat": 499.86297607421877,
-            "lengthBeats": 0.0
+            "beat": 499.8630065917969,
+            "lengthBeats": 0.0,
+            "pitch": 66,
+            "velocity": 36
         },
         {
             "lane": 1,
-            "beat": 500.5126037597656,
-            "lengthBeats": 0.0
+            "beat": 500.5126647949219,
+            "lengthBeats": 0.0,
+            "pitch": 66,
+            "velocity": 46
         },
         {
             "lane": 0,
             "beat": 501.3950500488281,
-            "lengthBeats": 0.0
+            "lengthBeats": 0.0,
+            "pitch": 62,
+            "velocity": 49
         },
         {
             "lane": 2,
             "beat": 503.4061584472656,
-            "lengthBeats": 0.0
+            "lengthBeats": 0.0,
+            "pitch": 74,
+            "velocity": 38
         },
         {
             "lane": 2,
-            "beat": 504.9388732910156,
-            "lengthBeats": 0.0
+            "beat": 504.9387512207031,
+            "lengthBeats": 0.0,
+            "pitch": 74,
+            "velocity": 35
         },
         {
             "lane": 3,
-            "beat": 506.3699951171875,
-            "lengthBeats": 0.0
+            "beat": 506.37005615234377,
+            "lengthBeats": 0.0,
+            "pitch": 78,
+            "velocity": 43
         },
         {
             "lane": 2,
-            "beat": 507.22711181640627,
-            "lengthBeats": 0.0
+            "beat": 507.2271423339844,
+            "lengthBeats": 0.0,
+            "pitch": 74,
+            "velocity": 44
         },
         {
             "lane": 0,
-            "beat": 508.2946472167969,
-            "lengthBeats": 0.0
+            "beat": 508.294677734375,
+            "lengthBeats": 0.0,
+            "pitch": 64,
+            "velocity": 46
         },
         {
             "lane": 1,
-            "beat": 509.1973571777344,
-            "lengthBeats": 0.0
+            "beat": 509.19744873046877,
+            "lengthBeats": 0.0,
+            "pitch": 67,
+            "velocity": 38
         },
         {
             "lane": 3,
-            "beat": 510.243408203125,
-            "lengthBeats": 0.0
+            "beat": 510.24346923828127,
+            "lengthBeats": 0.0,
+            "pitch": 79,
+            "velocity": 60
         },
         {
             "lane": 2,
-            "beat": 513.33837890625,
-            "lengthBeats": 0.0
+            "beat": 513.3384399414063,
+            "lengthBeats": 0.0,
+            "pitch": 76,
+            "velocity": 48
         },
         {
             "lane": 0,
-            "beat": 513.9132080078125,
-            "lengthBeats": 0.0
+            "beat": 513.9131469726563,
+            "lengthBeats": 0.0,
+            "pitch": 66,
+            "velocity": 54
         },
         {
             "lane": 0,
             "beat": 516.448974609375,
-            "lengthBeats": 0.0
+            "lengthBeats": 0.0,
+            "pitch": 62,
+            "velocity": 36
         },
         {
             "lane": 1,
-            "beat": 517.0093994140625,
-            "lengthBeats": 0.0
+            "beat": 517.009521484375,
+            "lengthBeats": 0.0,
+            "pitch": 66,
+            "velocity": 40
         },
         {
             "lane": 1,
             "beat": 518.2491455078125,
-            "lengthBeats": 0.0
+            "lengthBeats": 0.0,
+            "pitch": 66,
+            "velocity": 37
         },
         {
             "lane": 0,
-            "beat": 519.2108764648438,
-            "lengthBeats": 0.0
+            "beat": 519.2107543945313,
+            "lengthBeats": 0.0,
+            "pitch": 64,
+            "velocity": 57
         },
         {
             "lane": 3,
-            "beat": 520.92431640625,
-            "lengthBeats": 0.0
+            "beat": 520.9243774414063,
+            "lengthBeats": 0.0,
+            "pitch": 78,
+            "velocity": 37
         },
         {
             "lane": 0,
-            "beat": 521.5597534179688,
-            "lengthBeats": 0.0
+            "beat": 521.5596923828125,
+            "lengthBeats": 0.0,
+            "pitch": 62,
+            "velocity": 55
         },
         {
             "lane": 3,
-            "beat": 522.1327514648438,
-            "lengthBeats": 0.0
+            "beat": 522.1326904296875,
+            "lengthBeats": 0.0,
+            "pitch": 78,
+            "velocity": 36
         },
         {
             "lane": 1,
-            "beat": 523.051025390625,
-            "lengthBeats": 0.0
+            "beat": 523.0509643554688,
+            "lengthBeats": 0.0,
+            "pitch": 66,
+            "velocity": 40
         },
         {
             "lane": 0,
-            "beat": 524.24267578125,
-            "lengthBeats": 0.0
+            "beat": 524.2426147460938,
+            "lengthBeats": 0.0,
+            "pitch": 64,
+            "velocity": 50
         },
         {
             "lane": 0,
             "beat": 525.506591796875,
-            "lengthBeats": 0.0
+            "lengthBeats": 0.0,
+            "pitch": 64,
+            "velocity": 66
         },
         {
             "lane": 2,
             "beat": 526.98779296875,
-            "lengthBeats": 0.0
+            "lengthBeats": 0.0,
+            "pitch": 74,
+            "velocity": 40
         },
         {
             "lane": 0,
-            "beat": 527.602783203125,
-            "lengthBeats": 0.0
+            "beat": 527.6027221679688,
+            "lengthBeats": 0.0,
+            "pitch": 64,
+            "velocity": 46
         },
         {
             "lane": 0,
-            "beat": 528.300048828125,
-            "lengthBeats": 0.0
+            "beat": 528.2999267578125,
+            "lengthBeats": 0.0,
+            "pitch": 61,
+            "velocity": 49
         },
         {
             "lane": 1,
-            "beat": 528.8692016601563,
-            "lengthBeats": 0.0
+            "beat": 528.869140625,
+            "lengthBeats": 0.0,
+            "pitch": 61,
+            "velocity": 55
         },
         {
             "lane": 3,
-            "beat": 529.6103515625,
-            "lengthBeats": 0.0
+            "beat": 529.6102905273438,
+            "lengthBeats": 0.0,
+            "pitch": 73,
+            "velocity": 33
         },
         {
             "lane": 0,
-            "beat": 530.24951171875,
-            "lengthBeats": 0.0
+            "beat": 530.2495727539063,
+            "lengthBeats": 0.0,
+            "pitch": 61,
+            "velocity": 76
         },
         {
             "lane": 2,
-            "beat": 531.84130859375,
-            "lengthBeats": 1.4506309032440186
+            "beat": 531.8414306640625,
+            "lengthBeats": 1.4504715204238892,
+            "pitch": 71,
+            "velocity": 65
         },
         {
             "lane": 2,
-            "beat": 534.1553955078125,
-            "lengthBeats": 1.3861949443817139
+            "beat": 534.1552734375,
+            "lengthBeats": 1.3862926959991456,
+            "pitch": 78,
+            "velocity": 50
         },
         {
             "lane": 3,
             "beat": 535.9541015625,
-            "lengthBeats": 0.0
+            "lengthBeats": 0.0,
+            "pitch": 93,
+            "velocity": 47
         },
         {
             "lane": 1,
-            "beat": 536.7730712890625,
-            "lengthBeats": 1.643944501876831
+            "beat": 536.7731323242188,
+            "lengthBeats": 1.6439019441604615,
+            "pitch": 78,
+            "velocity": 51
         },
         {
             "lane": 1,
-            "beat": 538.8313598632813,
-            "lengthBeats": 0.0
+            "beat": 538.8314208984375,
+            "lengthBeats": 0.0,
+            "pitch": 76,
+            "velocity": 72
         },
         {
             "lane": 0,
-            "beat": 539.85302734375,
-            "lengthBeats": 1.5210744142532349
+            "beat": 539.8529663085938,
+            "lengthBeats": 1.5211049318313599,
+            "pitch": 76,
+            "velocity": 61
         },
         {
             "lane": 1,
             "beat": 541.7689208984375,
-            "lengthBeats": 0.0
+            "lengthBeats": 0.0,
+            "pitch": 79,
+            "velocity": 52
         },
         {
             "lane": 3,
-            "beat": 542.8246459960938,
-            "lengthBeats": 0.0
+            "beat": 542.8245849609375,
+            "lengthBeats": 0.0,
+            "pitch": 97,
+            "velocity": 58
         },
         {
             "lane": 1,
-            "beat": 543.8699340820313,
-            "lengthBeats": 0.0
+            "beat": 543.8700561523438,
+            "lengthBeats": 0.0,
+            "pitch": 78,
+            "velocity": 49
         },
         {
             "lane": 0,
-            "beat": 544.8246459960938,
-            "lengthBeats": 0.0
+            "beat": 544.8247680664063,
+            "lengthBeats": 0.0,
+            "pitch": 76,
+            "velocity": 71
         },
         {
             "lane": 3,
-            "beat": 545.8125610351563,
-            "lengthBeats": 0.0
+            "beat": 545.8126220703125,
+            "lengthBeats": 0.0,
+            "pitch": 93,
+            "velocity": 36
         },
         {
             "lane": 0,
-            "beat": 546.8134765625,
-            "lengthBeats": 0.0
+            "beat": 546.8135986328125,
+            "lengthBeats": 0.0,
+            "pitch": 73,
+            "velocity": 77
         },
         {
             "lane": 2,
-            "beat": 549.85302734375,
-            "lengthBeats": 0.0
+            "beat": 549.8529052734375,
+            "lengthBeats": 0.0,
+            "pitch": 88,
+            "velocity": 56
         },
         {
             "lane": 0,
-            "beat": 550.8042602539063,
-            "lengthBeats": 0.0
+            "beat": 550.8043212890625,
+            "lengthBeats": 0.0,
+            "pitch": 74,
+            "velocity": 75
         },
         {
             "lane": 2,
-            "beat": 551.8167114257813,
-            "lengthBeats": 0.0
+            "beat": 551.8167724609375,
+            "lengthBeats": 0.0,
+            "pitch": 93,
+            "velocity": 47
         },
         {
             "lane": 0,
-            "beat": 553.82763671875,
-            "lengthBeats": 0.0
+            "beat": 553.8276977539063,
+            "lengthBeats": 0.0,
+            "pitch": 88,
+            "velocity": 48
         },
         {
             "lane": 1,
-            "beat": 554.8424072265625,
-            "lengthBeats": 0.0
+            "beat": 554.8424682617188,
+            "lengthBeats": 0.0,
+            "pitch": 78,
+            "velocity": 47
         },
         {
             "lane": 0,
-            "beat": 555.9019775390625,
-            "lengthBeats": 1.1614233255386353
+            "beat": 555.902099609375,
+            "lengthBeats": 1.1612097024917603,
+            "pitch": 76,
+            "velocity": 63
         },
         {
             "lane": 0,
-            "beat": 558.7496337890625,
-            "lengthBeats": 0.0
+            "beat": 558.7496948242188,
+            "lengthBeats": 0.0,
+            "pitch": 74,
+            "velocity": 72
         },
         {
             "lane": 1,
-            "beat": 559.3131713867188,
-            "lengthBeats": 0.0
+            "beat": 559.313232421875,
+            "lengthBeats": 0.0,
+            "pitch": 73,
+            "velocity": 60
         },
         {
             "lane": 3,
-            "beat": 559.8695678710938,
-            "lengthBeats": 1.8397095203399659
+            "beat": 559.86962890625,
+            "lengthBeats": 1.8395172357559205,
+            "pitch": 97,
+            "velocity": 49
         },
         {
             "lane": 1,
-            "beat": 562.8118896484375,
-            "lengthBeats": 0.0
+            "beat": 562.8118286132813,
+            "lengthBeats": 0.0,
+            "pitch": 76,
+            "velocity": 94
         },
         {
             "lane": 3,
             "beat": 563.84619140625,
-            "lengthBeats": 0.0
+            "lengthBeats": 0.0,
+            "pitch": 86,
+            "velocity": 47
         },
         {
             "lane": 0,
             "beat": 565.7002563476563,
-            "lengthBeats": 0.0
+            "lengthBeats": 0.0,
+            "pitch": 71,
+            "velocity": 37
         },
         {
             "lane": 1,
-            "beat": 566.822509765625,
-            "lengthBeats": 0.0
+            "beat": 566.8223876953125,
+            "lengthBeats": 0.0,
+            "pitch": 74,
+            "velocity": 71
         },
         {
             "lane": 3,
-            "beat": 567.8261108398438,
-            "lengthBeats": 0.0
+            "beat": 567.8259887695313,
+            "lengthBeats": 0.0,
+            "pitch": 93,
+            "velocity": 42
         },
         {
             "lane": 0,
-            "beat": 569.1336059570313,
-            "lengthBeats": 0.0
+            "beat": 569.1336669921875,
+            "lengthBeats": 0.0,
+            "pitch": 71,
+            "velocity": 46
         },
         {
             "lane": 1,
-            "beat": 570.8150634765625,
-            "lengthBeats": 0.0
+            "beat": 570.8151245117188,
+            "lengthBeats": 0.0,
+            "pitch": 76,
+            "velocity": 58
         },
         {
             "lane": 1,
             "beat": 571.886962890625,
-            "lengthBeats": 1.5868817567825318
+            "lengthBeats": 1.5868909358978272,
+            "pitch": 76,
+            "velocity": 68
         },
         {
             "lane": 3,
-            "beat": 574.8416137695313,
-            "lengthBeats": 0.0
+            "beat": 574.841552734375,
+            "lengthBeats": 0.0,
+            "pitch": 97,
+            "velocity": 55
         },
         {
             "lane": 0,
-            "beat": 575.8623657226563,
-            "lengthBeats": 0.0
+            "beat": 575.8623046875,
+            "lengthBeats": 0.0,
+            "pitch": 73,
+            "velocity": 58
         },
         {
             "lane": 1,
-            "beat": 576.8375244140625,
-            "lengthBeats": 0.0
+            "beat": 576.8375854492188,
+            "lengthBeats": 0.0,
+            "pitch": 76,
+            "velocity": 85
         },
         {
             "lane": 3,
-            "beat": 577.8318481445313,
-            "lengthBeats": 0.0
+            "beat": 577.8319702148438,
+            "lengthBeats": 0.0,
+            "pitch": 97,
+            "velocity": 55
         },
         {
             "lane": 0,
             "beat": 578.7930297851563,
-            "lengthBeats": 0.0
+            "lengthBeats": 0.0,
+            "pitch": 73,
+            "velocity": 67
         },
         {
             "lane": 0,
-            "beat": 579.8407592773438,
-            "lengthBeats": 1.24599027633667
+            "beat": 579.8406982421875,
+            "lengthBeats": 1.2460851669311524,
+            "pitch": 71,
+            "velocity": 60
         },
         {
             "lane": 2,
-            "beat": 581.9724731445313,
-            "lengthBeats": 0.0
+            "beat": 581.9723510742188,
+            "lengthBeats": 0.0,
+            "pitch": 88,
+            "velocity": 60
         },
         {
             "lane": 0,
-            "beat": 583.3048706054688,
-            "lengthBeats": 0.0
+            "beat": 583.3048095703125,
+            "lengthBeats": 0.0,
+            "pitch": 73,
+            "velocity": 62
         },
         {
             "lane": 1,
-            "beat": 584.029541015625,
-            "lengthBeats": 1.4025529623031617
+            "beat": 584.0294799804688,
+            "lengthBeats": 1.4025870561599732,
+            "pitch": 74,
+            "velocity": 50
         },
         {
             "lane": 2,
             "beat": 585.831787109375,
-            "lengthBeats": 0.0
+            "lengthBeats": 0.0,
+            "pitch": 88,
+            "velocity": 62
         },
         {
             "lane": 0,
             "beat": 586.8226318359375,
-            "lengthBeats": 0.0
+            "lengthBeats": 0.0,
+            "pitch": 76,
+            "velocity": 79
         },
         {
             "lane": 0,
-            "beat": 587.9881591796875,
-            "lengthBeats": 0.0
+            "beat": 587.9880981445313,
+            "lengthBeats": 0.0,
+            "pitch": 76,
+            "velocity": 68
         },
         {
             "lane": 1,
             "beat": 590.1751708984375,
-            "lengthBeats": 1.3408607244491578
+            "lengthBeats": 1.3409291505813599,
+            "pitch": 71,
+            "velocity": 47
         },
         {
             "lane": 2,
-            "beat": 591.9083251953125,
-            "lengthBeats": 0.0
+            "beat": 591.9083862304688,
+            "lengthBeats": 0.0,
+            "pitch": 88,
+            "velocity": 41
         },
         {
             "lane": 3,
             "beat": 592.8623657226563,
-            "lengthBeats": 1.3831830024719239
+            "lengthBeats": 1.3831851482391358,
+            "pitch": 97,
+            "velocity": 54
         },
         {
             "lane": 0,
-            "beat": 594.789306640625,
-            "lengthBeats": 0.0
+            "beat": 594.7893676757813,
+            "lengthBeats": 0.0,
+            "pitch": 70,
+            "velocity": 41
+        }
+    ],
+    "ghosts": [
+        {
+            "beat": 17.821752548217775,
+            "pitch": 62,
+            "velocity": 82
+        },
+        {
+            "beat": 22.87165641784668,
+            "pitch": 62,
+            "velocity": 90
+        },
+        {
+            "beat": 33.85940933227539,
+            "pitch": 64,
+            "velocity": 85
+        },
+        {
+            "beat": 39.75693130493164,
+            "pitch": 64,
+            "velocity": 81
+        },
+        {
+            "beat": 41.88994216918945,
+            "pitch": 61,
+            "velocity": 85
+        },
+        {
+            "beat": 51.33742141723633,
+            "pitch": 67,
+            "velocity": 63
+        },
+        {
+            "beat": 53.80400848388672,
+            "pitch": 71,
+            "velocity": 64
+        },
+        {
+            "beat": 54.76627731323242,
+            "pitch": 79,
+            "velocity": 51
+        },
+        {
+            "beat": 71.4836196899414,
+            "pitch": 67,
+            "velocity": 55
+        },
+        {
+            "beat": 75.22716522216797,
+            "pitch": 74,
+            "velocity": 65
+        },
+        {
+            "beat": 76.77210235595703,
+            "pitch": 71,
+            "velocity": 57
+        },
+        {
+            "beat": 82.0838394165039,
+            "pitch": 66,
+            "velocity": 54
+        },
+        {
+            "beat": 96.92518615722656,
+            "pitch": 66,
+            "velocity": 48
+        },
+        {
+            "beat": 98.45039367675781,
+            "pitch": 66,
+            "velocity": 66
+        },
+        {
+            "beat": 99.03231811523438,
+            "pitch": 90,
+            "velocity": 48
+        },
+        {
+            "beat": 99.71995544433594,
+            "pitch": 64,
+            "velocity": 52
+        },
+        {
+            "beat": 104.16898345947266,
+            "pitch": 59,
+            "velocity": 52
+        },
+        {
+            "beat": 106.57312774658203,
+            "pitch": 64,
+            "velocity": 52
+        },
+        {
+            "beat": 107.94122314453125,
+            "pitch": 62,
+            "velocity": 65
+        },
+        {
+            "beat": 109.46614074707031,
+            "pitch": 61,
+            "velocity": 59
+        },
+        {
+            "beat": 114.82685089111328,
+            "pitch": 66,
+            "velocity": 61
+        },
+        {
+            "beat": 116.8195571899414,
+            "pitch": 66,
+            "velocity": 61
+        },
+        {
+            "beat": 120.4291000366211,
+            "pitch": 64,
+            "velocity": 79
+        },
+        {
+            "beat": 123.97688293457031,
+            "pitch": 61,
+            "velocity": 74
+        },
+        {
+            "beat": 127.43966674804688,
+            "pitch": 62,
+            "velocity": 73
+        },
+        {
+            "beat": 131.84376525878907,
+            "pitch": 64,
+            "velocity": 78
+        },
+        {
+            "beat": 132.84852600097657,
+            "pitch": 66,
+            "velocity": 46
+        },
+        {
+            "beat": 133.40174865722657,
+            "pitch": 66,
+            "velocity": 46
+        },
+        {
+            "beat": 134.217041015625,
+            "pitch": 66,
+            "velocity": 64
+        },
+        {
+            "beat": 144.6090545654297,
+            "pitch": 66,
+            "velocity": 54
+        },
+        {
+            "beat": 145.56959533691407,
+            "pitch": 66,
+            "velocity": 87
+        },
+        {
+            "beat": 147.83714294433595,
+            "pitch": 64,
+            "velocity": 62
+        },
+        {
+            "beat": 148.9199981689453,
+            "pitch": 62,
+            "velocity": 39
+        },
+        {
+            "beat": 151.3856658935547,
+            "pitch": 66,
+            "velocity": 74
+        },
+        {
+            "beat": 152.96670532226563,
+            "pitch": 76,
+            "velocity": 35
+        },
+        {
+            "beat": 154.6985626220703,
+            "pitch": 79,
+            "velocity": 40
+        },
+        {
+            "beat": 157.8511962890625,
+            "pitch": 64,
+            "velocity": 78
+        },
+        {
+            "beat": 160.61338806152345,
+            "pitch": 66,
+            "velocity": 70
+        },
+        {
+            "beat": 163.39846801757813,
+            "pitch": 66,
+            "velocity": 68
+        },
+        {
+            "beat": 165.91119384765626,
+            "pitch": 78,
+            "velocity": 50
+        },
+        {
+            "beat": 167.3378143310547,
+            "pitch": 66,
+            "velocity": 74
+        },
+        {
+            "beat": 167.85755920410157,
+            "pitch": 66,
+            "velocity": 36
+        },
+        {
+            "beat": 172.4690704345703,
+            "pitch": 61,
+            "velocity": 70
+        },
+        {
+            "beat": 173.15122985839845,
+            "pitch": 61,
+            "velocity": 82
+        },
+        {
+            "beat": 177.90948486328126,
+            "pitch": 66,
+            "velocity": 68
+        },
+        {
+            "beat": 180.88409423828126,
+            "pitch": 66,
+            "velocity": 54
+        },
+        {
+            "beat": 181.38340759277345,
+            "pitch": 66,
+            "velocity": 63
+        },
+        {
+            "beat": 184.0016326904297,
+            "pitch": 62,
+            "velocity": 61
+        },
+        {
+            "beat": 184.8448486328125,
+            "pitch": 76,
+            "velocity": 45
+        },
+        {
+            "beat": 186.4241943359375,
+            "pitch": 79,
+            "velocity": 50
+        },
+        {
+            "beat": 186.8928985595703,
+            "pitch": 79,
+            "velocity": 64
+        },
+        {
+            "beat": 189.14273071289063,
+            "pitch": 64,
+            "velocity": 75
+        },
+        {
+            "beat": 192.38108825683595,
+            "pitch": 61,
+            "velocity": 81
+        },
+        {
+            "beat": 196.49880981445313,
+            "pitch": 64,
+            "velocity": 81
+        },
+        {
+            "beat": 199.96473693847657,
+            "pitch": 64,
+            "velocity": 66
+        },
+        {
+            "beat": 201.3821563720703,
+            "pitch": 64,
+            "velocity": 74
+        },
+        {
+            "beat": 202.83924865722657,
+            "pitch": 62,
+            "velocity": 70
+        },
+        {
+            "beat": 209.3577880859375,
+            "pitch": 66,
+            "velocity": 68
+        },
+        {
+            "beat": 217.81259155273438,
+            "pitch": 76,
+            "velocity": 68
+        },
+        {
+            "beat": 221.83717346191407,
+            "pitch": 76,
+            "velocity": 68
+        },
+        {
+            "beat": 230.71551513671876,
+            "pitch": 76,
+            "velocity": 36
+        },
+        {
+            "beat": 245.3040771484375,
+            "pitch": 69,
+            "velocity": 67
+        },
+        {
+            "beat": 246.5258026123047,
+            "pitch": 67,
+            "velocity": 85
+        },
+        {
+            "beat": 248.4125518798828,
+            "pitch": 67,
+            "velocity": 88
+        },
+        {
+            "beat": 248.8291015625,
+            "pitch": 67,
+            "velocity": 93
+        },
+        {
+            "beat": 250.1915740966797,
+            "pitch": 69,
+            "velocity": 76
+        },
+        {
+            "beat": 251.34825134277345,
+            "pitch": 79,
+            "velocity": 41
+        },
+        {
+            "beat": 252.861083984375,
+            "pitch": 73,
+            "velocity": 46
+        },
+        {
+            "beat": 256.8374328613281,
+            "pitch": 78,
+            "velocity": 48
+        },
+        {
+            "beat": 258.89764404296877,
+            "pitch": 76,
+            "velocity": 55
+        },
+        {
+            "beat": 259.89898681640627,
+            "pitch": 66,
+            "velocity": 53
+        },
+        {
+            "beat": 260.8443298339844,
+            "pitch": 73,
+            "velocity": 40
+        },
+        {
+            "beat": 262.8648681640625,
+            "pitch": 71,
+            "velocity": 58
+        },
+        {
+            "beat": 264.29339599609377,
+            "pitch": 66,
+            "velocity": 86
+        },
+        {
+            "beat": 265.2480163574219,
+            "pitch": 71,
+            "velocity": 50
+        },
+        {
+            "beat": 266.78643798828127,
+            "pitch": 71,
+            "velocity": 57
+        },
+        {
+            "beat": 268.74176025390627,
+            "pitch": 71,
+            "velocity": 55
+        },
+        {
+            "beat": 271.88507080078127,
+            "pitch": 66,
+            "velocity": 54
+        },
+        {
+            "beat": 275.00830078125,
+            "pitch": 66,
+            "velocity": 56
+        },
+        {
+            "beat": 277.8175964355469,
+            "pitch": 59,
+            "velocity": 54
+        },
+        {
+            "beat": 280.52899169921877,
+            "pitch": 64,
+            "velocity": 38
+        },
+        {
+            "beat": 281.9622802734375,
+            "pitch": 79,
+            "velocity": 39
+        },
+        {
+            "beat": 284.473876953125,
+            "pitch": 67,
+            "velocity": 76
+        },
+        {
+            "beat": 287.2455139160156,
+            "pitch": 64,
+            "velocity": 44
+        },
+        {
+            "beat": 288.8465881347656,
+            "pitch": 61,
+            "velocity": 67
+        },
+        {
+            "beat": 290.1333312988281,
+            "pitch": 66,
+            "velocity": 77
+        },
+        {
+            "beat": 294.703369140625,
+            "pitch": 66,
+            "velocity": 57
+        },
+        {
+            "beat": 299.2677001953125,
+            "pitch": 59,
+            "velocity": 62
+        },
+        {
+            "beat": 300.379150390625,
+            "pitch": 62,
+            "velocity": 70
+        },
+        {
+            "beat": 303.51287841796877,
+            "pitch": 61,
+            "velocity": 74
+        },
+        {
+            "beat": 305.8073425292969,
+            "pitch": 66,
+            "velocity": 31
+        },
+        {
+            "beat": 314.3919372558594,
+            "pitch": 79,
+            "velocity": 41
+        },
+        {
+            "beat": 314.84405517578127,
+            "pitch": 79,
+            "velocity": 36
+        },
+        {
+            "beat": 315.7376708984375,
+            "pitch": 79,
+            "velocity": 51
+        },
+        {
+            "beat": 325.34576416015627,
+            "pitch": 64,
+            "velocity": 56
+        },
+        {
+            "beat": 327.0673522949219,
+            "pitch": 66,
+            "velocity": 70
+        },
+        {
+            "beat": 327.8983459472656,
+            "pitch": 66,
+            "velocity": 41
+        },
+        {
+            "beat": 329.4736633300781,
+            "pitch": 66,
+            "velocity": 55
+        },
+        {
+            "beat": 333.5047607421875,
+            "pitch": 61,
+            "velocity": 69
+        },
+        {
+            "beat": 334.7288818359375,
+            "pitch": 61,
+            "velocity": 51
+        },
+        {
+            "beat": 338.16668701171877,
+            "pitch": 74,
+            "velocity": 55
+        },
+        {
+            "beat": 341.2957763671875,
+            "pitch": 62,
+            "velocity": 54
+        },
+        {
+            "beat": 343.41448974609377,
+            "pitch": 62,
+            "velocity": 68
+        },
+        {
+            "beat": 353.8782958984375,
+            "pitch": 71,
+            "velocity": 53
+        },
+        {
+            "beat": 358.440185546875,
+            "pitch": 74,
+            "velocity": 63
+        },
+        {
+            "beat": 359.8266296386719,
+            "pitch": 73,
+            "velocity": 53
+        },
+        {
+            "beat": 367.8354187011719,
+            "pitch": 73,
+            "velocity": 53
+        },
+        {
+            "beat": 371.8482666015625,
+            "pitch": 74,
+            "velocity": 64
+        },
+        {
+            "beat": 372.2464294433594,
+            "pitch": 74,
+            "velocity": 95
+        },
+        {
+            "beat": 374.1381530761719,
+            "pitch": 74,
+            "velocity": 94
+        },
+        {
+            "beat": 377.6027526855469,
+            "pitch": 74,
+            "velocity": 58
+        },
+        {
+            "beat": 386.62701416015627,
+            "pitch": 74,
+            "velocity": 37
+        },
+        {
+            "beat": 399.2199401855469,
+            "pitch": 71,
+            "velocity": 88
+        },
+        {
+            "beat": 400.078125,
+            "pitch": 70,
+            "velocity": 73
+        },
+        {
+            "beat": 410.0819396972656,
+            "pitch": 62,
+            "velocity": 87
+        },
+        {
+            "beat": 411.4807434082031,
+            "pitch": 62,
+            "velocity": 71
+        },
+        {
+            "beat": 416.31109619140627,
+            "pitch": 66,
+            "velocity": 61
+        },
+        {
+            "beat": 416.9616394042969,
+            "pitch": 70,
+            "velocity": 76
+        },
+        {
+            "beat": 419.4119567871094,
+            "pitch": 74,
+            "velocity": 67
+        },
+        {
+            "beat": 419.8717956542969,
+            "pitch": 74,
+            "velocity": 54
+        },
+        {
+            "beat": 425.4443664550781,
+            "pitch": 67,
+            "velocity": 53
+        },
+        {
+            "beat": 427.17852783203127,
+            "pitch": 67,
+            "velocity": 45
+        },
+        {
+            "beat": 427.80279541015627,
+            "pitch": 71,
+            "velocity": 49
+        },
+        {
+            "beat": 430.5822448730469,
+            "pitch": 66,
+            "velocity": 48
+        },
+        {
+            "beat": 432.17474365234377,
+            "pitch": 66,
+            "velocity": 63
+        },
+        {
+            "beat": 433.5954284667969,
+            "pitch": 66,
+            "velocity": 76
+        },
+        {
+            "beat": 437.3265686035156,
+            "pitch": 74,
+            "velocity": 62
+        },
+        {
+            "beat": 439.8381652832031,
+            "pitch": 71,
+            "velocity": 61
+        },
+        {
+            "beat": 441.540283203125,
+            "pitch": 74,
+            "velocity": 46
+        },
+        {
+            "beat": 444.77764892578127,
+            "pitch": 74,
+            "velocity": 41
+        },
+        {
+            "beat": 453.4699401855469,
+            "pitch": 64,
+            "velocity": 89
+        },
+        {
+            "beat": 455.8360900878906,
+            "pitch": 64,
+            "velocity": 60
+        },
+        {
+            "beat": 456.00634765625,
+            "pitch": 66,
+            "velocity": 61
+        },
+        {
+            "beat": 458.45062255859377,
+            "pitch": 67,
+            "velocity": 76
+        },
+        {
+            "beat": 459.3636779785156,
+            "pitch": 71,
+            "velocity": 45
+        },
+        {
+            "beat": 459.880615234375,
+            "pitch": 71,
+            "velocity": 62
+        },
+        {
+            "beat": 464.0462951660156,
+            "pitch": 70,
+            "velocity": 41
+        },
+        {
+            "beat": 464.6251525878906,
+            "pitch": 73,
+            "velocity": 49
+        },
+        {
+            "beat": 468.1133117675781,
+            "pitch": 62,
+            "velocity": 65
+        },
+        {
+            "beat": 475.8986511230469,
+            "pitch": 64,
+            "velocity": 74
+        },
+        {
+            "beat": 483.1102600097656,
+            "pitch": 62,
+            "velocity": 74
+        },
+        {
+            "beat": 484.6467590332031,
+            "pitch": 64,
+            "velocity": 68
+        },
+        {
+            "beat": 486.7895202636719,
+            "pitch": 62,
+            "velocity": 65
+        },
+        {
+            "beat": 489.0750732421875,
+            "pitch": 59,
+            "velocity": 55
+        },
+        {
+            "beat": 491.1033935546875,
+            "pitch": 64,
+            "velocity": 61
+        },
+        {
+            "beat": 492.7022705078125,
+            "pitch": 62,
+            "velocity": 56
+        },
+        {
+            "beat": 495.17266845703127,
+            "pitch": 61,
+            "velocity": 49
+        },
+        {
+            "beat": 495.9713134765625,
+            "pitch": 73,
+            "velocity": 39
+        },
+        {
+            "beat": 502.896728515625,
+            "pitch": 62,
+            "velocity": 40
+        },
+        {
+            "beat": 506.06561279296877,
+            "pitch": 66,
+            "velocity": 61
+        },
+        {
+            "beat": 506.8609924316406,
+            "pitch": 64,
+            "velocity": 58
+        },
+        {
+            "beat": 508.750244140625,
+            "pitch": 67,
+            "velocity": 38
+        },
+        {
+            "beat": 517.7024536132813,
+            "pitch": 62,
+            "velocity": 64
+        },
+        {
+            "beat": 519.6328125,
+            "pitch": 74,
+            "velocity": 33
+        },
+        {
+            "beat": 525.0867919921875,
+            "pitch": 64,
+            "velocity": 51
+        },
+        {
+            "beat": 526.0289916992188,
+            "pitch": 62,
+            "velocity": 40
+        },
+        {
+            "beat": 526.5900268554688,
+            "pitch": 62,
+            "velocity": 51
+        },
+        {
+            "beat": 529.3463745117188,
+            "pitch": 61,
+            "velocity": 59
+        },
+        {
+            "beat": 530.6212768554688,
+            "pitch": 61,
+            "velocity": 67
+        },
+        {
+            "beat": 539.31787109375,
+            "pitch": 74,
+            "velocity": 66
+        },
+        {
+            "beat": 543.5204467773438,
+            "pitch": 73,
+            "velocity": 48
+        },
+        {
+            "beat": 551.1129150390625,
+            "pitch": 78,
+            "velocity": 56
+        },
+        {
+            "beat": 555.2680053710938,
+            "pitch": 78,
+            "velocity": 56
+        },
+        {
+            "beat": 567.3218994140625,
+            "pitch": 73,
+            "velocity": 70
+        },
+        {
+            "beat": 580.1144409179688,
+            "pitch": 74,
+            "velocity": 42
         }
     ]
 }

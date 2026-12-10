@@ -49,6 +49,11 @@ namespace PixelBeat.EditorTools.BeatmapGen
         public int Level;
         public bool Chord;
         public double HoldBeats;
+        /// <summary>Melodi modu: çalınacak MIDI perdesi (-1 = yok) ve velocity.</summary>
+        public int Pitch = -1;
+        public int Velocity;
+        /// <summary>Akorun alttaki notasının perdesi (-1 = yok).</summary>
+        public int ChordPitch = -1;
     }
 
     /// <summary>Onset'leri beat ızgarasına oturtur, zorluğa göre seçer, hold ve akor işaretler.</summary>
